@@ -25,6 +25,7 @@ import { HistorySection } from "@/components/sections/HistorySection";
 import { PresentFutureSection } from "@/components/sections/PresentFutureSection";
 import { GlossaryQuizSection } from "@/components/sections/GlossaryQuizSection";
 import { NewToF1Section } from "@/components/sections/NewToF1Section";
+import { TeamDossierSection } from "@/components/sections/TeamDossierSection";
 import { LiveStandingsStrip } from "@/components/sections/LiveStandingsStrip";
 import { RoadmapFooter } from "@/components/sections/RoadmapFooter";
 
@@ -165,6 +166,7 @@ export function HomePageShell() {
 
       {/* Active dedicated full view */}
       {activePageView === "new-to-f1" && <NewToF1Section />}
+      {activePageView === "team-dossier" && <TeamDossierSection />}
       {activePageView === "steering-wheel" && <SteeringWheelSection />}
       {activePageView === "tires" && <TiresSection />}
       {activePageView === "tracks" && <TracksSection />}

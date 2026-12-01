@@ -15,6 +15,7 @@ import type { InstagramPreviewTarget } from "@/components/ui/InstagramModal";
 
 export const SIDEBAR_VIEW_IDS = [
   "new-to-f1",
+  "team-dossier",
   "steering-wheel",
   "tires",
   "tracks",
@@ -41,7 +42,7 @@ interface TeamThemeContextValue {
   pendingHomeScrollId: string | null;
   clearPendingHomeScrollId: () => void;
   openPageView: (id: string) => void;
-  openTeamInSidebar: (id: string) => void;
+  openTeamDossier: (id?: string) => void;
   instagramTarget: InstagramPreviewTarget | null;
   setInstagramTarget: (target: InstagramPreviewTarget | null) => void;
 }
@@ -58,7 +59,7 @@ const TeamThemeContext = createContext<TeamThemeContextValue>({
   pendingHomeScrollId: null,
   clearPendingHomeScrollId: () => {},
   openPageView: () => {},
-  openTeamInSidebar: () => {},
+  openTeamDossier: () => {},
   instagramTarget: null,
   setInstagramTarget: () => {},
 });
@@ -138,11 +139,15 @@ export function TeamThemeProvider({
     [activePageView]
   );
 
-  const openTeamInSidebar = useCallback((id: string) => {
-    setSelectedTeamId(id);
-    setExplorerOpenState(false);
-    setSidebarOpenState(true);
-  }, []);
+  const openTeamDossier = useCallback(
+    (id?: string) => {
+      if (id) {
+        setSelectedTeamId(id);
+      }
+      openPageView("team-dossier");
+    },
+    [openPageView]
+  );
 
   const value = useMemo(
     () => ({
@@ -157,7 +162,7 @@ export function TeamThemeProvider({
       pendingHomeScrollId,
       clearPendingHomeScrollId,
       openPageView,
-      openTeamInSidebar,
+      openTeamDossier,
       instagramTarget,
       setInstagramTarget,
     }),
@@ -172,7 +177,7 @@ export function TeamThemeProvider({
       pendingHomeScrollId,
       clearPendingHomeScrollId,
       openPageView,
-      openTeamInSidebar,
+      openTeamDossier,
       instagramTarget,
     ]
   );

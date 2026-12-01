@@ -33,6 +33,7 @@ const SECTION_ICONS: Record<string, typeof Layers> = {
   "f1-in-60s": Timer,
   "car-anatomy": Wrench,
   "new-to-f1": BookOpen,
+  "team-dossier": Shield,
   "steering-wheel": Gamepad2,
   tires: Disc,
   tracks: Globe,

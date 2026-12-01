@@ -45,7 +45,7 @@ export function HeroSection() {
   const isViewportActive = useViewportActive(sectionRef);
   const { prefersReducedMotion, setActiveSectionId, scrollToSection } =
     useScrollContext();
-  const { selectedTeam, selectedTeamId, setSelectedTeamId, openTeamInSidebar } =
+  const { selectedTeam, selectedTeamId, setSelectedTeamId, openTeamDossier } =
     useTeamTheme();
 
   useEffect(() => {
@@ -191,7 +191,7 @@ export function HeroSection() {
           })}
           <button
             type="button"
-            onClick={() => openTeamInSidebar(selectedTeamId)}
+            onClick={() => openTeamDossier(selectedTeamId)}
             className="rounded-xl px-2.5 py-1 font-mono text-[11px] font-semibold text-white transition hover:opacity-90"
             style={{ backgroundColor: selectedTeam.accentColor }}
           >

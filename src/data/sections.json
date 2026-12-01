@@ -28,6 +28,13 @@
     "status": "live"
   },
   {
+    "id": "team-dossier",
+    "number": "01B",
+    "title": "Constructor & Paddock Dossier",
+    "shortTitle": "Team Dossier",
+    "status": "live"
+  },
+  {
     "id": "steering-wheel",
     "number": "04",
     "title": "Steering Wheel Deep Dive",

@@ -26,7 +26,7 @@ export function TeamsSection() {
   const sectionRef = useRef<HTMLElement>(null);
   const { setActiveSectionId } = useScrollContext();
   const {
-    openTeamInSidebar,
+    openTeamDossier,
     selectedTeam,
     selectedTeamId,
     setSelectedTeamId,
@@ -151,7 +151,7 @@ export function TeamsSection() {
                     </button>
                     <button
                       type="button"
-                      onClick={() => openTeamInSidebar(team.id)}
+                      onClick={() => openTeamDossier(team.id)}
                       className="rounded-full border border-white/15 bg-white/[0.04] px-3 py-1.5 font-mono text-[11px] text-zinc-200 transition hover:bg-white/15"
                     >
                       Dossier

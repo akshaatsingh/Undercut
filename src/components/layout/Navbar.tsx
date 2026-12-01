@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { BookOpen, ChevronDown, Layers, Shield, Trophy, X } from "lucide-react";
 import { SITE_SECTIONS } from "@/lib/data";
@@ -12,10 +13,11 @@ import {
 } from "@/components/layout/TeamThemeContext";
 
 export function Navbar() {
+  const pathname = usePathname();
+  const router = useRouter();
   const { activeSectionId } = useScrollContext();
   const {
     selectedTeam,
-    setSidebarOpen,
     setExplorerOpen,
     activePageView,
     openPageView,
@@ -31,6 +33,9 @@ export function Navbar() {
   const handleNavigate = (id: string) => {
     setDrawerOpen(false);
     openPageView(id);
+    if (pathname !== "/") {
+      router.push("/");
+    }
   };
 
   return (
@@ -130,8 +135,18 @@ export function Navbar() {
             </button>
             <button
               type="button"
-              onClick={() => setSidebarOpen(true)}
+              onClick={() => handleNavigate("team-dossier")}
               className="flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.05] px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-white/15"
+              style={{
+                borderColor:
+                  activePageView === "team-dossier"
+                    ? selectedTeam.accentColor
+                    : undefined,
+                backgroundColor:
+                  activePageView === "team-dossier"
+                    ? `${selectedTeam.accentColor}26`
+                    : undefined,
+              }}
             >
               <Shield
                 className="h-3.5 w-3.5"

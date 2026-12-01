@@ -5,7 +5,6 @@ import { ScrollProvider } from "@/components/layout/ScrollProvider";
 import { TeamThemeProvider } from "@/components/layout/TeamThemeContext";
 import { ScrollProgressBar } from "@/components/layout/ScrollProgressBar";
 import { Navbar } from "@/components/layout/Navbar";
-import { TeamSidebar } from "@/components/layout/TeamSidebar";
 import { ChaptersSidebar } from "@/components/layout/ChaptersSidebar";
 import { InstagramModal } from "@/components/ui/InstagramModal";
 
@@ -57,7 +56,6 @@ export default function RootLayout({
             <ScrollProgressBar />
             <Navbar />
             <ChaptersSidebar />
-            <TeamSidebar />
             <InstagramModal />
             <main id="main-content">{children}</main>
           </ScrollProvider>
