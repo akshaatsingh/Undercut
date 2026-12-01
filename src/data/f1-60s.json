@@ -1,0 +1,73 @@
+[
+  {
+    "id": "what-is-f1",
+    "stepNumber": "01 / 05",
+    "title": "What is Formula 1?",
+    "headline": "The pinnacle of single-seater motorsport engineering.",
+    "summary": "Ten constructors build two bespoke open-wheel cars each season under one strict FIA rulebook ('the Formula'), racing across 24 Grands Prix worldwide for two championships.",
+    "bullets": [
+      "Drivers' World Championship & Constructors' Championship",
+      "~305 km race distance (typically 44–78 laps per circuit)",
+      "Over 1,000 engineers behind every 2-car garage"
+    ],
+    "visualType": "overview",
+    "accentStat": { "label": "Cornering Force", "value": "Up to 6G" }
+  },
+  {
+    "id": "race-weekend",
+    "stepNumber": "02 / 05",
+    "title": "The Race Weekend",
+    "headline": "Three days of setup, knockout speed, and Sunday strategy.",
+    "summary": "Every Grand Prix builds toward Sunday's start lights through practice, a three-stage knockout Qualifying session (Q1, Q2, Q3), and on six select weekends, a 100 km Sprint race.",
+    "bullets": [
+      "Friday: Free Practice 1 & 2 (setup, fuel loads, tire wear runs)",
+      "Saturday: FP3 + Knockout Qualifying (Q1 → Q2 → Q3 Pole Shootout)",
+      "Sprint Weekends: Sprint Qualifying + 100 km Sprint Race before GP Quali",
+      "Sunday: Grand Prix (~90–120 minutes of tire & undercut chess)"
+    ],
+    "visualType": "weekend",
+    "accentStat": { "label": "Knockout Format", "value": "Q1 · Q2 · Q3" }
+  },
+  {
+    "id": "points-system",
+    "stepNumber": "03 / 05",
+    "title": "Points System",
+    "headline": "Every position inside the top 10 pays off.",
+    "summary": "Only the top 10 finishers score Grand Prix championship points, with a steep 25-point reward for victory—plus top-8 points on Sprint Saturdays.",
+    "bullets": [
+      "GP Top 10: 25 · 18 · 15 · 12 · 10 · 8 · 6 · 4 · 2 · 1",
+      "Sprint Top 8: 8 · 7 · 6 · 5 · 4 · 3 · 2 · 1",
+      "Both drivers' scores combine for the Constructors' Trophy"
+    ],
+    "visualType": "points",
+    "accentStat": { "label": "Grand Prix Win", "value": "25 PTS" }
+  },
+  {
+    "id": "track-flags",
+    "stepNumber": "04 / 05",
+    "title": "Track Flags",
+    "headline": "Instant visual telemetry from marshals at 330 km/h.",
+    "summary": "Light panels and marshal flags govern safety, overtaking bans, penalties, and race neutralization within fractions of a second.",
+    "bullets": [
+      "Green: Track clear · Yellow / Double Yellow: Slow down, no overtaking",
+      "Red: Session suspended immediately · Blue: Let faster lapping car pass",
+      "Black & Orange: Mechanical damage, pit immediately · Checkered: Finish"
+    ],
+    "visualType": "flags",
+    "accentStat": { "label": "Marshal Reaction", "value": "< 0.4 sec" }
+  },
+  {
+    "id": "drs-overtaking",
+    "stepNumber": "05 / 05",
+    "title": "DRS & Active Aero",
+    "headline": "Shedding rear-wing drag on demand for +18 km/h.",
+    "summary": "When a chasing car runs within 1.0 second of the car ahead at a detection point, the driver opens the Drag Reduction System flap on designated straights to close the gap.",
+    "bullets": [
+      "Trigger: <= 1.000s gap at the DRS detection line",
+      "Effect: Upper rear-wing flap flattens, cutting drag ~20–25%",
+      "2026 Evolution: Transitions to driver-controlled Active Aero + Overtake Mode"
+    ],
+    "visualType": "drs",
+    "accentStat": { "label": "Speed Gain", "value": "+15 to 20 km/h" }
+  }
+]

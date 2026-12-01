@@ -1,0 +1,118 @@
+{
+  "milestones": [
+    {
+      "year": "1950",
+      "era": "Front-Engine Pioneers",
+      "title": "The First World Championship",
+      "category": "Rules",
+      "summary": "Giuseppe Farina wins the inaugural Formula 1 World Championship race at Silverstone for Alfa Romeo in front of King George VI.",
+      "highlightFact": "Alfa Romeo 158: 1.5L supercharged straight-8, zero seatbelts."
+    },
+    {
+      "year": "1954–1957",
+      "era": "The Fangio Benchmark",
+      "title": "Juan Manuel Fangio's Five Titles",
+      "category": "Champion",
+      "summary": "Winning championships with four different marques (Alfa Romeo, Maserati, Mercedes, Ferrari), Fangio sets a record that stood unbroken for 46 years.",
+      "highlightFact": "46.15% career Grand Prix win rate (24 wins in 52 starts)."
+    },
+    {
+      "year": "1958–1961",
+      "era": "Mid-Engine Revolution",
+      "title": "Cooper Moves the Engine Behind",
+      "category": "Iconic Car",
+      "summary": "Jack Brabham and John Cooper prove mid-engine balance crushes front-engine dinosaurs, triggering an engineering paradigm shift overnight.",
+      "highlightFact": "Every single F1 car since 1961 has placed the engine behind the driver."
+    },
+    {
+      "year": "1968",
+      "era": "Dawn of Aerodynamics",
+      "title": "Wings & Sponsorship Arrive",
+      "category": "Iconic Car",
+      "summary": "Colin Chapman's Lotus 49B introduces inverted airfoils for downforce and the first commercial liveries, transforming F1 into an aero war.",
+      "highlightFact": "Downforce instantly raised cornering speeds across every circuit."
+    },
+    {
+      "year": "1976–1978",
+      "era": "Ground Effect & Courage",
+      "title": "Lauda's Survival & Lotus 79",
+      "category": "Safety",
+      "summary": "Niki Lauda's Nürburgring crash catalyzes modern circuit safety and medical teams, while Mario Andretti's Lotus 79 introduces Venturi ground-effect suction.",
+      "highlightFact": "The Lotus 79 'Black Beauty' ran sliding skirts sealing underbody air."
+    },
+    {
+      "year": "1988",
+      "era": "Turbo Titans",
+      "title": "McLaren MP4/4 & Senna vs Prost",
+      "category": "Iconic Car",
+      "summary": "Ayrton Senna and Alain Prost win 15 of 16 races in Gordon Murray's ultra-low Honda-powered MP4/4, launching the fiercest rivalry in sport.",
+      "highlightFact": "93.75% single-season win rate — still a benchmark for dominance."
+    },
+    {
+      "year": "1994",
+      "era": "Safety Awakening",
+      "title": "Imola & Modern Survival Cells",
+      "category": "Safety",
+      "summary": "The tragic loss of Roland Ratzenberger and Ayrton Senna at Imola triggers FIA Professor Sid Watkins' sweeping revolution in crash structures, HANS devices, and circuit barriers.",
+      "highlightFact": "Catalyzed carbon survival cells, wheel tethers, and HANS head restraints."
+    },
+    {
+      "year": "2000–2004",
+      "era": "Screaming V10 Peak",
+      "title": "Schumacher & Ferrari F2004",
+      "category": "Champion",
+      "summary": "Michael Schumacher, Jean Todt, and Ross Brawn rewrite the record books with five straight titles, culminating in the 19,000-RPM V10 F2004.",
+      "highlightFact": "7 World Championships and 91 wins — records once thought untouchable."
+    },
+    {
+      "year": "2014–2020",
+      "era": "Turbo-Hybrid Dynasty",
+      "title": "Mercedes & Lewis Hamilton",
+      "category": "Champion",
+      "summary": "F1 shifts to 1.6L V6 Turbo-Hybrid power units exceeding 50% thermal efficiency; Lewis Hamilton matches 7 titles and surpasses 100 poles and wins.",
+      "highlightFact": "105 wins and 104 pole positions (and counting)."
+    },
+    {
+      "year": "2018",
+      "era": "Cockpit Safety",
+      "title": "The Titanium Halo",
+      "category": "Safety",
+      "summary": "Despite initial skepticism, the 125 kN Grade-5 titanium Halo proves invaluable—saving Romain Grosjean, Lewis Hamilton, and Zhou Guanyu from catastrophic impacts.",
+      "highlightFact": "Rated for over 12 metric tons of vertical force."
+    },
+    {
+      "year": "2021–2025",
+      "era": "Ground-Effect Return & Cost Cap",
+      "title": "Verstappen Era & McLaren Surge",
+      "category": "Rules",
+      "summary": "A $135M+ FIA Cost Cap levels financial muscle while 2022 ground-effect Venturi cars let drivers follow closely—bringing Red Bull dominance and a multi-team resurgence.",
+      "highlightFact": "Max Verstappen wins 19 of 22 races in 2023 (86.4% win rate)."
+    }
+  ],
+  "records": [
+    {
+      "title": "Most World Titles",
+      "holder": "Michael Schumacher & Lewis Hamilton",
+      "stat": "7 Championships",
+      "note": "Juan Manuel Fangio (5), Alain Prost & Sebastian Vettel & Max Verstappen (4)."
+    },
+    {
+      "title": "Most Grand Prix Wins",
+      "holder": "Lewis Hamilton",
+      "stat": "105 Wins",
+      "note": "Followed by Michael Schumacher (91) and Max Verstappen (63+)."
+    },
+    {
+      "title": "Most Pole Positions",
+      "holder": "Lewis Hamilton",
+      "stat": "104 Poles",
+      "note": "Followed by Michael Schumacher (68) and Ayrton Senna (65)."
+    },
+    {
+      "title": "Most Constructors' Titles",
+      "holder": "Scuderia Ferrari",
+      "stat": "16 Titles",
+      "note": "McLaren & Williams tied at 9, Mercedes at 8, Lotus at 7, Red Bull at 6."
+    }
+  ]
+}

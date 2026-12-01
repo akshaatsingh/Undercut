@@ -1,0 +1,1067 @@
+[
+  {
+    "id": "verstappen",
+    "number": 1,
+    "name": "Max Verstappen",
+    "code": "VER",
+    "teamId": "red-bull",
+    "teamName": "Red Bull Racing",
+    "teamColor": "#3671C6",
+    "nationality": "Dutch",
+    "flag": "NL",
+    "age": 29,
+    "titles": 4,
+    "wins": 63,
+    "podiums": 113,
+    "poles": 41,
+    "helmetColors": [
+      "#0F172A",
+      "#E10600",
+      "#FACC15"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2015–2016",
+        "team": "Toro Rosso",
+        "note": "Youngest F1 starter in history at 17"
+      },
+      {
+        "years": "2016–Present",
+        "team": "Red Bull Racing",
+        "note": "Won debut Red Bull race in Spain 2016; 4x World Champion"
+      }
+    ],
+    "teammateName": "Yuki Tsunoda / Liam Lawson",
+    "teammateComparison": {
+      "qualiEdge": "+0.42s avg",
+      "racePaceEdge": "+0.51s/lap",
+      "pointsSharePct": 78
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@maxverstappen1",
+        "url": "https://instagram.com/maxverstappen1"
+      },
+      {
+        "platform": "x",
+        "handle": "@Max33Verstappen",
+        "url": "https://x.com/Max33Verstappen"
+      },
+      {
+        "platform": "website",
+        "handle": "verstappen.com",
+        "url": "https://www.verstappen.com"
+      },
+      {
+        "platform": "youtube",
+        "todo": "TODO: verify official YouTube handle"
+      }
+    ],
+    "image": "/images/portraits/verstappen.jpg"
+  },
+  {
+    "id": "norris",
+    "number": 4,
+    "name": "Lando Norris",
+    "code": "NOR",
+    "teamId": "mclaren",
+    "teamName": "McLaren",
+    "teamColor": "#FF8000",
+    "nationality": "British",
+    "flag": "GB",
+    "age": 27,
+    "titles": 0,
+    "wins": 5,
+    "podiums": 28,
+    "poles": 10,
+    "helmetColors": [
+      "#D9F99D",
+      "#18181B",
+      "#FF8000"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2019–Present",
+        "team": "McLaren",
+        "note": "Maiden F1 win in Miami 2024; spearheaded McLaren's Constructors' title"
+      }
+    ],
+    "teammateName": "Oscar Piastri",
+    "teammateComparison": {
+      "qualiEdge": "+0.09s avg",
+      "racePaceEdge": "+0.06s/lap",
+      "pointsSharePct": 54
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@landonorris",
+        "url": "https://instagram.com/landonorris"
+      },
+      {
+        "platform": "x",
+        "handle": "@LandoNorris",
+        "url": "https://x.com/LandoNorris"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@LandoNorris",
+        "url": "https://youtube.com/@LandoNorris"
+      },
+      {
+        "platform": "website",
+        "handle": "landonorris.com",
+        "url": "https://landonorris.com"
+      }
+    ],
+    "image": "/images/portraits/norris.jpg"
+  },
+  {
+    "id": "piastri",
+    "number": 81,
+    "name": "Oscar Piastri",
+    "code": "PIA",
+    "teamId": "mclaren",
+    "teamName": "McLaren",
+    "teamColor": "#FF8000",
+    "nationality": "Australian",
+    "flag": "AU",
+    "age": 25,
+    "titles": 0,
+    "wins": 5,
+    "podiums": 14,
+    "poles": 2,
+    "helmetColors": [
+      "#1E293B",
+      "#FF8000",
+      "#FACC15"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2023–Present",
+        "team": "McLaren",
+        "note": "F3 & F2 champion; maiden GP wins in Hungary & Baku 2024"
+      }
+    ],
+    "teammateName": "Lando Norris",
+    "teammateComparison": {
+      "qualiEdge": "-0.09s avg",
+      "racePaceEdge": "-0.06s/lap",
+      "pointsSharePct": 46
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@oscarpiastri",
+        "url": "https://instagram.com/oscarpiastri"
+      },
+      {
+        "platform": "x",
+        "handle": "@OscarPiastri",
+        "url": "https://x.com/OscarPiastri"
+      },
+      {
+        "platform": "website",
+        "handle": "oscarpiastri.com",
+        "url": "https://oscarpiastri.com"
+      },
+      {
+        "platform": "tiktok",
+        "todo": "TODO: verify official TikTok handle"
+      }
+    ],
+    "image": "/images/portraits/piastri.jpg"
+  },
+  {
+    "id": "leclerc",
+    "number": 16,
+    "name": "Charles Leclerc",
+    "code": "LEC",
+    "teamId": "ferrari",
+    "teamName": "Ferrari",
+    "teamColor": "#E80020",
+    "nationality": "Monégasque",
+    "flag": "MC",
+    "age": 29,
+    "titles": 0,
+    "wins": 8,
+    "podiums": 43,
+    "poles": 26,
+    "helmetColors": [
+      "#DC2626",
+      "#FFFFFF",
+      "#18181B"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2018",
+        "team": "Sauber",
+        "note": "Standout rookie campaign"
+      },
+      {
+        "years": "2019–Present",
+        "team": "Scuderia Ferrari",
+        "note": "Home Monaco & Monza 2024 winner; qualifying specialist"
+      }
+    ],
+    "teammateName": "Lewis Hamilton",
+    "teammateComparison": {
+      "qualiEdge": "+0.11s avg",
+      "racePaceEdge": "+0.04s/lap",
+      "pointsSharePct": 52
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@charles_leclerc",
+        "url": "https://instagram.com/charles_leclerc"
+      },
+      {
+        "platform": "x",
+        "handle": "@Charles_Leclerc",
+        "url": "https://x.com/Charles_Leclerc"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@CharlesLeclerc",
+        "url": "https://youtube.com/@CharlesLeclerc"
+      },
+      {
+        "platform": "website",
+        "handle": "charlesleclerc.com",
+        "url": "https://www.charlesleclerc.com"
+      }
+    ],
+    "image": "/images/portraits/leclerc.jpg"
+  },
+  {
+    "id": "hamilton",
+    "number": 44,
+    "name": "Lewis Hamilton",
+    "code": "HAM",
+    "teamId": "ferrari",
+    "teamName": "Ferrari",
+    "teamColor": "#E80020",
+    "nationality": "British",
+    "flag": "GB",
+    "age": 41,
+    "titles": 7,
+    "wins": 105,
+    "podiums": 202,
+    "poles": 104,
+    "helmetColors": [
+      "#FACC15",
+      "#7C3AED",
+      "#18181B"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2007–2012",
+        "team": "McLaren",
+        "note": "2008 World Champion"
+      },
+      {
+        "years": "2013–2024",
+        "team": "Mercedes",
+        "note": "6x World Champion, 84 Mercedes wins"
+      },
+      {
+        "years": "2025–Present",
+        "team": "Scuderia Ferrari",
+        "note": "Blockbuster Maranello chapter"
+      }
+    ],
+    "teammateName": "Charles Leclerc",
+    "teammateComparison": {
+      "qualiEdge": "-0.11s avg",
+      "racePaceEdge": "-0.04s/lap",
+      "pointsSharePct": 48
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@lewishamilton",
+        "url": "https://instagram.com/lewishamilton"
+      },
+      {
+        "platform": "x",
+        "handle": "@LewisHamilton",
+        "url": "https://x.com/LewisHamilton"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@LewisHamilton",
+        "url": "https://youtube.com/@LewisHamilton"
+      },
+      {
+        "platform": "website",
+        "handle": "lewishamilton.com",
+        "url": "https://www.lewishamilton.com"
+      }
+    ],
+    "image": "/images/portraits/hamilton.jpg"
+  },
+  {
+    "id": "russell",
+    "number": 63,
+    "name": "George Russell",
+    "code": "RUS",
+    "teamId": "mercedes",
+    "teamName": "Mercedes",
+    "teamColor": "#27F4D2",
+    "nationality": "British",
+    "flag": "GB",
+    "age": 28,
+    "titles": 0,
+    "wins": 3,
+    "podiums": 17,
+    "poles": 5,
+    "helmetColors": [
+      "#0F172A",
+      "#27F4D2",
+      "#FFFFFF"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2019–2021",
+        "team": "Williams",
+        "note": "'Mr. Saturday' qualifying heroics"
+      },
+      {
+        "years": "2022–Present",
+        "team": "Mercedes",
+        "note": "Team leader; wins in Brazil, Austria & Las Vegas"
+      }
+    ],
+    "teammateName": "Kimi Antonelli",
+    "teammateComparison": {
+      "qualiEdge": "+0.28s avg",
+      "racePaceEdge": "+0.22s/lap",
+      "pointsSharePct": 65
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@georgerussell63",
+        "url": "https://instagram.com/georgerussell63"
+      },
+      {
+        "platform": "x",
+        "handle": "@GeorgeRussell63",
+        "url": "https://x.com/GeorgeRussell63"
+      },
+      {
+        "platform": "website",
+        "todo": "TODO: verify official personal website URL"
+      }
+    ],
+    "image": "/images/portraits/russell.jpg"
+  },
+  {
+    "id": "antonelli",
+    "number": 12,
+    "name": "Andrea Kimi Antonelli",
+    "code": "ANT",
+    "teamId": "mercedes",
+    "teamName": "Mercedes",
+    "teamColor": "#27F4D2",
+    "nationality": "Italian",
+    "flag": "IT",
+    "age": 20,
+    "titles": 0,
+    "wins": 0,
+    "podiums": 1,
+    "poles": 0,
+    "helmetColors": [
+      "#0284C7",
+      "#27F4D2",
+      "#FFFFFF"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2025–Present",
+        "team": "Mercedes",
+        "note": "Promoted straight from F2 at 18 as Mercedes prodigy"
+      }
+    ],
+    "teammateName": "George Russell",
+    "teammateComparison": {
+      "qualiEdge": "-0.28s avg",
+      "racePaceEdge": "-0.22s/lap",
+      "pointsSharePct": 35
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "todo": "TODO: verify official Instagram handle"
+      },
+      {
+        "platform": "x",
+        "todo": "TODO: verify official X handle"
+      }
+    ],
+    "image": "/images/portraits/antonelli.jpg"
+  },
+  {
+    "id": "alonso",
+    "number": 14,
+    "name": "Fernando Alonso",
+    "code": "ALO",
+    "teamId": "aston-martin",
+    "teamName": "Aston Martin",
+    "teamColor": "#229971",
+    "nationality": "Spanish",
+    "flag": "ES",
+    "age": 45,
+    "titles": 2,
+    "wins": 32,
+    "podiums": 106,
+    "poles": 22,
+    "helmetColors": [
+      "#0284C7",
+      "#FACC15",
+      "#E10600"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2001–2018",
+        "team": "Minardi / Renault / McLaren / Ferrari",
+        "note": "2005 & 2006 World Champion; 400+ GP starts"
+      },
+      {
+        "years": "2023–Present",
+        "team": "Aston Martin",
+        "note": "8 podiums in 2023; evergreen racecraft benchmark"
+      }
+    ],
+    "teammateName": "Lance Stroll",
+    "teammateComparison": {
+      "qualiEdge": "+0.39s avg",
+      "racePaceEdge": "+0.34s/lap",
+      "pointsSharePct": 74
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@fernandoalo_oficial",
+        "url": "https://instagram.com/fernandoalo_oficial"
+      },
+      {
+        "platform": "x",
+        "handle": "@alo_oficial",
+        "url": "https://x.com/alo_oficial"
+      },
+      {
+        "platform": "website",
+        "handle": "fernandoalonso.com",
+        "url": "https://www.fernandoalonso.com"
+      }
+    ],
+    "image": "/images/portraits/alonso.jpg"
+  },
+  {
+    "id": "stroll",
+    "number": 18,
+    "name": "Lance Stroll",
+    "code": "STR",
+    "teamId": "aston-martin",
+    "teamName": "Aston Martin",
+    "teamColor": "#229971",
+    "nationality": "Canadian",
+    "flag": "CA",
+    "age": 28,
+    "titles": 0,
+    "wins": 0,
+    "podiums": 3,
+    "poles": 1,
+    "helmetColors": [
+      "#229971",
+      "#FFFFFF",
+      "#E10600"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2017–2020",
+        "team": "Williams / Racing Point",
+        "note": "Baku 2017 podium & Turkey 2020 wet pole"
+      },
+      {
+        "years": "2021–Present",
+        "team": "Aston Martin",
+        "note": "Wet-weather starts specialist"
+      }
+    ],
+    "teammateName": "Fernando Alonso",
+    "teammateComparison": {
+      "qualiEdge": "-0.39s avg",
+      "racePaceEdge": "-0.34s/lap",
+      "pointsSharePct": 26
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@lance_stroll",
+        "url": "https://instagram.com/lance_stroll"
+      },
+      {
+        "platform": "x",
+        "todo": "TODO: verify official X handle"
+      }
+    ],
+    "image": "/images/portraits/stroll.jpg"
+  },
+  {
+    "id": "sainz",
+    "number": 55,
+    "name": "Carlos Sainz",
+    "code": "SAI",
+    "teamId": "williams",
+    "teamName": "Williams",
+    "teamColor": "#64C4FF",
+    "nationality": "Spanish",
+    "flag": "ES",
+    "age": 32,
+    "titles": 0,
+    "wins": 4,
+    "podiums": 27,
+    "poles": 6,
+    "helmetColors": [
+      "#1E293B",
+      "#E10600",
+      "#FACC15"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2015–2024",
+        "team": "Toro Rosso / Renault / McLaren / Ferrari",
+        "note": "4x GP winner including Melbourne & Mexico 2024"
+      },
+      {
+        "years": "2025–Present",
+        "team": "Williams",
+        "note": "Leading Grove's midfield resurgence"
+      }
+    ],
+    "teammateName": "Alex Albon",
+    "teammateComparison": {
+      "qualiEdge": "+0.08s avg",
+      "racePaceEdge": "+0.07s/lap",
+      "pointsSharePct": 53
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@carlossainz55",
+        "url": "https://instagram.com/carlossainz55"
+      },
+      {
+        "platform": "x",
+        "handle": "@Carlossainz55",
+        "url": "https://x.com/Carlossainz55"
+      },
+      {
+        "platform": "website",
+        "handle": "carlossainz.es",
+        "url": "https://www.carlossainz.es"
+      }
+    ],
+    "image": "/images/portraits/sainz.jpg"
+  },
+  {
+    "id": "albon",
+    "number": 23,
+    "name": "Alex Albon",
+    "code": "ALB",
+    "teamId": "williams",
+    "teamName": "Williams",
+    "teamColor": "#64C4FF",
+    "nationality": "Thai",
+    "flag": "TH",
+    "age": 30,
+    "titles": 0,
+    "wins": 0,
+    "podiums": 2,
+    "poles": 0,
+    "helmetColors": [
+      "#041E42",
+      "#64C4FF",
+      "#E10600"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2019–2020",
+        "team": "Toro Rosso / Red Bull Racing",
+        "note": "2 podiums at Mugello & Bahrain"
+      },
+      {
+        "years": "2022–Present",
+        "team": "Williams",
+        "note": "Tire management & defensive masterclasses"
+      }
+    ],
+    "teammateName": "Carlos Sainz",
+    "teammateComparison": {
+      "qualiEdge": "-0.08s avg",
+      "racePaceEdge": "-0.07s/lap",
+      "pointsSharePct": 47
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@alex_albon",
+        "url": "https://instagram.com/alex_albon"
+      },
+      {
+        "platform": "x",
+        "handle": "@alex_albon",
+        "url": "https://x.com/alex_albon"
+      },
+      {
+        "platform": "youtube",
+        "todo": "TODO: verify official YouTube handle"
+      }
+    ],
+    "image": "/images/portraits/albon.jpg"
+  },
+  {
+    "id": "gasly",
+    "number": 10,
+    "name": "Pierre Gasly",
+    "code": "GAS",
+    "teamId": "alpine",
+    "teamName": "Alpine",
+    "teamColor": "#FF87BC",
+    "nationality": "French",
+    "flag": "FR",
+    "age": 30,
+    "titles": 0,
+    "wins": 1,
+    "podiums": 5,
+    "poles": 0,
+    "helmetColors": [
+      "#0093CC",
+      "#FFFFFF",
+      "#E10600"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2017–2022",
+        "team": "Toro Rosso / Red Bull / AlphaTauri",
+        "note": "Shock 2020 Monza GP victory"
+      },
+      {
+        "years": "2023–Present",
+        "team": "Alpine",
+        "note": "Brazil 2024 podium heroics"
+      }
+    ],
+    "teammateName": "Alpine Second Seat",
+    "teammateComparison": {
+      "qualiEdge": "+0.26s avg",
+      "racePaceEdge": "+0.21s/lap",
+      "pointsSharePct": 68
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@pierregasly",
+        "url": "https://instagram.com/pierregasly"
+      },
+      {
+        "platform": "x",
+        "handle": "@PierreGASLY",
+        "url": "https://x.com/PierreGASLY"
+      }
+    ],
+    "image": "/images/portraits/gasly.jpg"
+  },
+  {
+    "id": "tsunoda",
+    "number": 22,
+    "name": "Yuki Tsunoda",
+    "code": "TSU",
+    "teamId": "racing-bulls",
+    "teamName": "Racing Bulls",
+    "teamColor": "#6692FF",
+    "nationality": "Japanese",
+    "flag": "JP",
+    "age": 26,
+    "titles": 0,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "helmetColors": [
+      "#FFFFFF",
+      "#E10600",
+      "#1E293B"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2021–Present",
+        "team": "AlphaTauri / Racing Bulls / Red Bull",
+        "note": "Punchy single-lap speed and aggressive overtakes"
+      }
+    ],
+    "teammateName": "Liam Lawson / Isack Hadjar",
+    "teammateComparison": {
+      "qualiEdge": "+0.18s avg",
+      "racePaceEdge": "+0.14s/lap",
+      "pointsSharePct": 60
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@yukitsunoda0511",
+        "url": "https://instagram.com/yukitsunoda0511"
+      },
+      {
+        "platform": "x",
+        "handle": "@yukitsunoda07",
+        "url": "https://x.com/yukitsunoda07"
+      }
+    ],
+    "image": "/images/portraits/tsunoda.jpg"
+  },
+  {
+    "id": "ocon",
+    "number": 31,
+    "name": "Esteban Ocon",
+    "code": "OCO",
+    "teamId": "haas",
+    "teamName": "Haas",
+    "teamColor": "#B6BABD",
+    "nationality": "French",
+    "flag": "FR",
+    "age": 30,
+    "titles": 0,
+    "wins": 1,
+    "podiums": 4,
+    "poles": 0,
+    "helmetColors": [
+      "#E10600",
+      "#18181B",
+      "#FFFFFF"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2016–2024",
+        "team": "Manor / Force India / Renault / Alpine",
+        "note": "2021 Hungarian GP winner; 2024 Interlagos P2"
+      },
+      {
+        "years": "2025–Present",
+        "team": "Haas",
+        "note": "Veteran anchor alongside Oliver Bearman"
+      }
+    ],
+    "teammateName": "Oliver Bearman",
+    "teammateComparison": {
+      "qualiEdge": "+0.05s avg",
+      "racePaceEdge": "+0.09s/lap",
+      "pointsSharePct": 52
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@estebanocon",
+        "url": "https://instagram.com/estebanocon"
+      },
+      {
+        "platform": "x",
+        "handle": "@OconEsteban",
+        "url": "https://x.com/OconEsteban"
+      }
+    ],
+    "image": "/images/portraits/ocon.jpg"
+  },
+  {
+    "id": "bearman",
+    "number": 87,
+    "name": "Oliver Bearman",
+    "code": "BEA",
+    "teamId": "haas",
+    "teamName": "Haas",
+    "teamColor": "#B6BABD",
+    "nationality": "British",
+    "flag": "GB",
+    "age": 21,
+    "titles": 0,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "helmetColors": [
+      "#E10600",
+      "#0284C7",
+      "#FFFFFF"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2024",
+        "team": "Ferrari / Haas (Super-Sub)",
+        "note": "Scored P7 on debut in Jeddah for Ferrari at 18"
+      },
+      {
+        "years": "2025–Present",
+        "team": "Haas",
+        "note": "Full-time Ferrari Academy graduate"
+      }
+    ],
+    "teammateName": "Esteban Ocon",
+    "teammateComparison": {
+      "qualiEdge": "-0.05s avg",
+      "racePaceEdge": "-0.09s/lap",
+      "pointsSharePct": 48
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@olliebearman",
+        "url": "https://instagram.com/olliebearman"
+      },
+      {
+        "platform": "x",
+        "todo": "TODO: verify official X handle"
+      }
+    ],
+    "image": "/images/portraits/bearman.jpg"
+  },
+  {
+    "id": "hulkenberg",
+    "number": 27,
+    "name": "Nico Hülkenberg",
+    "code": "HUL",
+    "teamId": "sauber-audi",
+    "teamName": "Sauber / Audi",
+    "teamColor": "#52E252",
+    "nationality": "German",
+    "flag": "DE",
+    "age": 39,
+    "titles": 0,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 1,
+    "helmetColors": [
+      "#18181B",
+      "#52E252",
+      "#FFFFFF"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2010–2024",
+        "team": "Williams / Force India / Renault / Haas",
+        "note": "Brazil 2010 pole; Q3 qualifying machine"
+      },
+      {
+        "years": "2025–Present",
+        "team": "Sauber / Audi",
+        "note": "Spearheading Audi's German factory entry"
+      }
+    ],
+    "teammateName": "Gabriel Bortoleto",
+    "teammateComparison": {
+      "qualiEdge": "+0.22s avg",
+      "racePaceEdge": "+0.19s/lap",
+      "pointsSharePct": 64
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@hulkhulkenberg",
+        "url": "https://instagram.com/hulkhulkenberg"
+      },
+      {
+        "platform": "x",
+        "handle": "@HulkHulkenberg",
+        "url": "https://x.com/HulkHulkenberg"
+      }
+    ],
+    "image": "/images/portraits/hulkenberg.jpg"
+  },
+  {
+    "id": "bortoleto",
+    "number": 5,
+    "name": "Gabriel Bortoleto",
+    "code": "BOR",
+    "teamId": "sauber-audi",
+    "teamName": "Sauber / Audi",
+    "teamColor": "#52E252",
+    "nationality": "Brazilian",
+    "flag": "BR",
+    "age": 22,
+    "titles": 0,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "helmetColors": [
+      "#10B981",
+      "#FACC15",
+      "#1E3A8A"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2023–2024",
+        "team": "F3 & F2",
+        "note": "Back-to-back FIA F3 and F2 Champion"
+      },
+      {
+        "years": "2025–Present",
+        "team": "Sauber / Audi",
+        "note": "Brazil's first full-time F1 driver since Massa"
+      }
+    ],
+    "teammateName": "Nico Hülkenberg",
+    "teammateComparison": {
+      "qualiEdge": "-0.22s avg",
+      "racePaceEdge": "-0.19s/lap",
+      "pointsSharePct": 36
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "todo": "TODO: verify official Instagram handle"
+      },
+      {
+        "platform": "x",
+        "todo": "TODO: verify official X handle"
+      }
+    ],
+    "image": "/images/portraits/bortoleto.jpg"
+  },
+  {
+    "id": "lawson",
+    "number": 30,
+    "name": "Liam Lawson",
+    "code": "LAW",
+    "teamId": "racing-bulls",
+    "teamName": "Racing Bulls",
+    "teamColor": "#6692FF",
+    "nationality": "New Zealander",
+    "flag": "NZ",
+    "age": 24,
+    "titles": 0,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "helmetColors": [
+      "#18181B",
+      "#E10600",
+      "#FFFFFF"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2023–Present",
+        "team": "AlphaTauri / Racing Bulls / Red Bull",
+        "note": "Scored points on 2023 Singapore stand-in debut"
+      }
+    ],
+    "teammateName": "Yuki Tsunoda",
+    "teammateComparison": {
+      "qualiEdge": "-0.12s avg",
+      "racePaceEdge": "-0.08s/lap",
+      "pointsSharePct": 44
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@liamlawson30",
+        "url": "https://instagram.com/liamlawson30"
+      },
+      {
+        "platform": "x",
+        "todo": "TODO: verify official X handle"
+      }
+    ],
+    "image": "/images/portraits/lawson.jpg"
+  },
+  {
+    "id": "hadjar",
+    "number": 6,
+    "name": "Isack Hadjar",
+    "code": "HAD",
+    "teamId": "racing-bulls",
+    "teamName": "Racing Bulls",
+    "teamColor": "#6692FF",
+    "nationality": "French",
+    "flag": "FR",
+    "age": 22,
+    "titles": 0,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "helmetColors": [
+      "#1D4ED8",
+      "#FFFFFF",
+      "#E10600"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2025–Present",
+        "team": "Racing Bulls",
+        "note": "2024 F2 Vice-Champion promoted to F1"
+      }
+    ],
+    "teammateName": "Yuki Tsunoda",
+    "teammateComparison": {
+      "qualiEdge": "-0.15s avg",
+      "racePaceEdge": "-0.14s/lap",
+      "pointsSharePct": 42
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "todo": "TODO: verify official Instagram handle"
+      },
+      {
+        "platform": "x",
+        "todo": "TODO: verify official X handle"
+      }
+    ],
+    "image": "/images/portraits/hadjar.jpg"
+  },
+  {
+    "id": "doohan",
+    "number": 7,
+    "name": "Jack Doohan",
+    "code": "DOO",
+    "teamId": "alpine",
+    "teamName": "Alpine",
+    "teamColor": "#FF87BC",
+    "nationality": "Australian",
+    "flag": "AU",
+    "age": 23,
+    "titles": 0,
+    "wins": 0,
+    "podiums": 0,
+    "poles": 0,
+    "helmetColors": [
+      "#0093CC",
+      "#FF87BC",
+      "#18181B"
+    ],
+    "careerTimeline": [
+      {
+        "years": "2024–Present",
+        "team": "Alpine",
+        "note": "Alpine Academy graduate making F1 debut in Abu Dhabi 2024"
+      }
+    ],
+    "teammateName": "Pierre Gasly",
+    "teammateComparison": {
+      "qualiEdge": "-0.26s avg",
+      "racePaceEdge": "-0.21s/lap",
+      "pointsSharePct": 32
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "todo": "TODO: verify official Instagram handle"
+      },
+      {
+        "platform": "x",
+        "todo": "TODO: verify official X handle"
+      }
+    ],
+    "image": "/images/portraits/doohan.jpg"
+  }
+]

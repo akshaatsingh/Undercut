@@ -1,0 +1,91 @@
+{
+  "compounds": [
+    {
+      "id": "soft",
+      "name": "Soft",
+      "code": "C4 / C5",
+      "color": "#E10600",
+      "category": "Dry Slick",
+      "gripScore": 96,
+      "durabilityScore": 35,
+      "optimalTempC": "90°C – 115°C",
+      "stintLengthLaps": "10 – 18 laps",
+      "summary": "Maximum mechanical adhesion and lightning-fast warm-up, built for Qualifying flyer laps and aggressive undercut stints.",
+      "idealConditions": "Low fuel qualifying runs, cool track surfaces, and short sprint stints."
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "code": "C3 / C4",
+      "color": "#FACC15",
+      "category": "Dry Slick",
+      "gripScore": 78,
+      "durabilityScore": 68,
+      "optimalTempC": "95°C – 120°C",
+      "stintLengthLaps": "20 – 32 laps",
+      "summary": "The tactical all-rounder balancing brisk warm-up with predictable degradation across long opening or middle stints.",
+      "idealConditions": "Balanced race strategies (1-stop or 2-stop) across most circuits."
+    },
+    {
+      "id": "hard",
+      "name": "Hard",
+      "code": "C1 / C2",
+      "color": "#F5F5F7",
+      "category": "Dry Slick",
+      "gripScore": 62,
+      "durabilityScore": 95,
+      "optimalTempC": "105°C – 130°C",
+      "stintLengthLaps": "30 – 48+ laps",
+      "summary": "Dense polymer compound engineered to survive high-energy, high-temperature corners like Silverstone and Suzuka without blistering.",
+      "idealConditions": "High-abrasion asphalt, hot track temps, and marathon 1-stop stints."
+    },
+    {
+      "id": "intermediate",
+      "name": "Intermediate",
+      "code": "INTER",
+      "color": "#10B981",
+      "category": "Wet Weather",
+      "gripScore": 74,
+      "durabilityScore": 60,
+      "optimalTempC": "65°C – 95°C",
+      "stintLengthLaps": "15 – 30 laps (drying track)",
+      "summary": "Shallow directional tread evacuates ~30 liters of water per second at 300 km/h—the go-to tire in damp or drying conditions.",
+      "idealConditions": "Light rain, damp kerbs, or crossover phases before slicks are safe."
+    },
+    {
+      "id": "wet",
+      "name": "Full Wet",
+      "code": "WET",
+      "color": "#3B82F6",
+      "category": "Wet Weather",
+      "gripScore": 66,
+      "durabilityScore": 70,
+      "optimalTempC": "50°C – 80°C",
+      "stintLengthLaps": "Until standing water clears",
+      "summary": "Deep-grooved extreme rain tire capable of dispersing up to 85 liters of standing water per second per tire at 300 km/h.",
+      "idealConditions": "Heavy downpours and deep standing puddles to prevent aquaplaning."
+    }
+  ],
+  "facts": [
+    {
+      "label": "Approx. Cost per Set",
+      "value": "~$2,700 – $3,300",
+      "detail": "Approximate estimate per 4-tire set; ~13 dry sets allocated per driver per weekend."
+    },
+    {
+      "label": "Fastest Pit Stop",
+      "value": "1.80 sec",
+      "detail": "Over 20 mechanics change all 4 center-lock 18-inch wheels under two seconds."
+    },
+    {
+      "label": "Tire Blankets",
+      "value": "70°C Pre-Heat",
+      "detail": "Electric thermal wraps pre-warm slicks up to 70°C before leaving the pit lane."
+    },
+    {
+      "label": "Sidewall Markings",
+      "value": "5 Color Bands",
+      "detail": "Red (Soft), Yellow (Medium), White (Hard), Green (Inter), Blue (Full Wet) for instant TV clarity."
+    }
+  ]
+}

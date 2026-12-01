@@ -1,0 +1,275 @@
+[
+  {
+    "id": "basics",
+    "number": "01",
+    "title": "What is Formula 1?",
+    "tagline": "The absolute fundamentals before your first lights-out.",
+    "readTime": "2 min read",
+    "topics": [
+      {
+        "title": "Why is it called 'Formula' 1?",
+        "badge": "Core Concept",
+        "explanation": "Unlike NASCAR or IndyCar where teams buy identical chassis, every Formula 1 team must design and build its own race car from scratch. The 'Formula' is the strict 100+ page FIA rulebook every team must follow—governing engine size, car weight, wing dimensions, safety crash structures, and budget caps. '1' signifies it is the highest tier of single-seater racing.",
+        "keyTakeaway": "F1 is as much an engineering war between factories as it is a driving battle on Sunday."
+      },
+      {
+        "title": "10 Teams, 20 Cars — How to Tell Teammates Apart",
+        "badge": "Spotting Guide",
+        "explanation": "Each of the 10 constructors enters two nearly identical cars. To spot which driver is which on TV at 320 km/h, look at the T-shaped camera pod mounted right above the driver's helmet: one car on every team has a BLACK T-Cam, and the other has a bright NEON YELLOW T-Cam. You can also check their helmet design and race number on the nose.",
+        "keyTakeaway": "Black T-Cam vs Neon Yellow T-Cam instantly identifies teammates in every TV shot."
+      },
+      {
+        "title": "Two Championships Are Fought Every Season",
+        "badge": "Championships",
+        "explanation": "1) Drivers' World Championship (WDC): Awarded to the single driver with the most points at year's end—this carries global glory. 2) Constructors' World Championship (WCC): Combines the points of BOTH drivers on each team. Over $1 billion in F1 prize money is distributed based on Constructors' standings, which is why teams sometimes ask teammates to swap positions.",
+        "keyTakeaway": "Drivers race for glory; Constructors race for over $100M+ in prize money and development wind-tunnel time."
+      },
+      {
+        "title": "Why F1 Cars Are Engineering Aliens",
+        "badge": "Physics",
+        "explanation": "An F1 car weighs ~800 kg (with driver) yet produces over 1,000 horsepower from a tiny 1.6L V6 Turbo-Hybrid engine. Its wings and underbody floor generate so much aerodynamic 'downforce' (suction pushing the car into the asphalt) that above 160 km/h it creates more downforce than its own weight—meaning it could theoretically drive upside down on a tunnel ceiling.",
+        "keyTakeaway": "F1 cars don't just accelerate fast—they brake from 330 to 70 km/h in 2.2 seconds at 5.5G+."
+      }
+    ]
+  },
+  {
+    "id": "weekend",
+    "number": "02",
+    "title": "Inside a Race Weekend",
+    "tagline": "Friday practice, Saturday shootouts, Sprint formats, and Sunday.",
+    "readTime": "3 min read",
+    "topics": [
+      {
+        "title": "Standard 3-Day Weekend (18 Races)",
+        "badge": "Schedule",
+        "explanation": "Friday features Free Practice 1 (FP1) and FP2—60-minute test sessions where teams run weird glowing green 'flow-vis' paint and aero rakes to calibrate downforce and tire wear. Saturday starts with FP3 (final tweaks), followed by Qualifying (deciding Sunday's starting grid). Sunday is the main Grand Prix.",
+        "keyTakeaway": "Zero championship points are scored in FP1, FP2, or FP3—they are pure engineering rehearsal.",
+        "examples": [
+          "Friday: FP1 (1 hr) + FP2 (1 hr)",
+          "Saturday: FP3 (1 hr) + Grand Prix Qualifying (1 hr)",
+          "Sunday: The Grand Prix (~305 km)"
+        ]
+      },
+      {
+        "title": "Sprint Weekends (6 Special Rounds)",
+        "badge": "Sprint Format",
+        "explanation": "Six weekends per year add a mini-race! Friday has just ONE practice (FP1) followed immediately by Sprint Qualifying (shortened knockout sessions: 12 / 10 / 8 min). Saturday starts with a 100 km (~30 min) flat-out Sprint Race where pit stops are NOT required and the top 8 score 8-7-6-5-4-3-2-1 points. Later Saturday afternoon is full Grand Prix Qualifying for Sunday.",
+        "keyTakeaway": "Sprint Saturdays give fans two competitive races in one weekend and leave teams only 1 hour of practice to nail setup."
+      },
+      {
+        "title": "Parc Fermé ('Closed Park') Lockdown",
+        "badge": "Critical Rule",
+        "explanation": "The moment a car leaves the garage for Qualifying, it enters Parc Fermé. Teams are strictly forbidden from changing suspension stiffness, ride height, wings, or gear ratios—only front wing flap angle, tire pressures, and damaged identical parts can be touched. Breaking Parc Fermé forces the driver to start Sunday's race from the Pit Lane.",
+        "keyTakeaway": "Whatever setup you qualify with is the exact car you must race on Sunday."
+      }
+    ]
+  },
+  {
+    "id": "qualifying",
+    "number": "03",
+    "title": "Qualifying, Pole Position & Grid",
+    "tagline": "How Q1, Q2, Q3 works and why Pole Position matters so much.",
+    "readTime": "3 min read",
+    "topics": [
+      {
+        "title": "What is Pole Position?",
+        "badge": "P1 Start",
+        "explanation": "Pole Position is 1st place (P1) on the starting grid for Sunday's race, awarded to the driver who sets the single fastest lap in Q3. Starting on Pole means zero cars blocking your view, clean undisturbed air for cooling & downforce, and the shortest path to Turn 1—historically, ~40–50% of Grands Prix (and ~80% at Monaco!) are won from Pole.",
+        "keyTakeaway": "Pole Position = fastest driver over one flying lap = P1 starting slot on Sunday."
+      },
+      {
+        "title": "The Q1 → Q2 → Q3 Knockout Format",
+        "badge": "1-Hour Shootout",
+        "explanation": "Qualifying lasts 60 minutes split into three elimination rounds where lap times reset to zero between rounds:",
+        "keyTakeaway": "One small lock-up or traffic jam in Q1 can knock a championship contender out in P16.",
+        "examples": [
+          "Q1 (18 mins): All 20 cars run. Slowest 5 (P16–P20) are eliminated and locked into those grid spots.",
+          "Q2 (15 mins): Top 15 advance. Times reset! Slowest 5 (P11–P15) are eliminated.",
+          "Q3 (12 mins): Final Top 10 Shootout on fresh Soft tires. Fastest lap takes Pole Position!"
+        ]
+      },
+      {
+        "title": "Track Evolution & The Qualifying 'Tow'",
+        "badge": "Pro Strategy",
+        "explanation": "Why do drivers wait until the final 90 seconds of Q3 to do their best lap? Because every car lapping lays sticky rubber onto the asphalt ('track evolution'), making the track 0.3–0.8 seconds faster at the very end! At fast tracks like Monza or Baku, teammates sometimes give each other a 'tow' (slipstream) down the straight for an extra +0.3s boost.",
+        "keyTakeaway": "The checkered flag lap in Q3 usually has the grippiest asphalt of the entire Saturday."
+      },
+      {
+        "title": "Grid Penalties & The 107% Rule",
+        "badge": "Stewards",
+        "explanation": "Drivers are only allowed a strict quota of engines, gearboxes, and batteries per season (e.g., 4 power units). Using an extra engine triggers a 5- or 10-place grid drop on Sunday—so a driver can win Pole Position on Saturday yet start P11! Meanwhile, the 107% safety rule requires every driver in Q1 to lap within 107% of the fastest Q1 time to qualify to race.",
+        "keyTakeaway": "Always check the 'Provisional Starting Grid' graphic on Sunday—penalties often reshuffle Saturday's order."
+      }
+    ]
+  },
+  {
+    "id": "race-day",
+    "number": "04",
+    "title": "Race Day: Lights Out to Podium",
+    "tagline": "Every minute of Sunday from garage exit to champagne.",
+    "readTime": "4 min read",
+    "topics": [
+      {
+        "title": "40 Minutes Before Start: Reconnaissance & Grid Walk",
+        "badge": "Pre-Race",
+        "explanation": "The pit lane opens 40 minutes before the race so drivers can drive out, check wind direction and track grip, and park in their assigned starting slots. Mechanics rush onto the grid with leaf-blower brake coolers, laptops, and 70°C electric tire blankets while VIPs and media walk the grid.",
+        "keyTakeaway": "If a driver crashes on the way to the grid, mechanics have minutes to repair it or start from the pit lane."
+      },
+      {
+        "title": "The Formation Lap (Warm-Up Lap)",
+        "badge": "T-2 Minutes",
+        "explanation": "Two minutes before the start, tire blankets come off and all 20 cars follow the leader on one warm-up lap. You'll see drivers violently weaving left and right—they aren't showing off! Weaving heats up the tire surface and scrubs off slick release coating, while hard braking heats the carbon brakes toward 400°C before lining up inside their yellow grid boxes.",
+        "keyTakeaway": "Every car must sit squarely inside its yellow painted grid box—stopping even 10 cm too far forward triggers a 5-second penalty."
+      },
+      {
+        "title": "Five Red Lights & Lights Out!",
+        "badge": "Race Start",
+        "explanation": "Once the last car (P20) parks at the back and the green flag waves behind them, the FIA Race Director triggers the starting gantry: 5 red light pairs illuminate one by one every second. Then there is an unpredictable randomized pause (between 0.2 and 3.0 seconds) so drivers cannot anticipate the timing—and suddenly ALL FIVE LIGHTS GO OUT! Drivers release twin rear clutch paddles simultaneously while fighting 1,000 HP wheelspin.",
+        "keyTakeaway": "Unlike traffic lights, F1 races start when the 5 red lights turn OFF—the fastest human reaction times are ~0.18 seconds."
+      },
+      {
+        "title": "Race Distance, Time Limits & Cool-Down Lap",
+        "badge": "Finish",
+        "explanation": "Every Grand Prix is the smallest number of laps needed to exceed 305 km (about 44–78 laps, except Monaco at ~260 km), or a maximum of 2 hours of active green-flag racing (3 hours total if paused by Red Flags). After the Checkered Flag, drivers deliberately drive off the clean racing line onto dirty rubber 'marbles' so sticky marbles cling to their tires and add ~1–2 kg of insurance weight before the mandatory FIA weigh-in!",
+        "keyTakeaway": "Being even 0.1 kg under minimum weight (~800 kg) after the race results in instant disqualification."
+      }
+    ]
+  },
+  {
+    "id": "strategy",
+    "number": "05",
+    "title": "Pit Stops, Tires & The Undercut",
+    "tagline": "How races are actually won on the pit wall.",
+    "readTime": "3 min read",
+    "topics": [
+      {
+        "title": "The Mandatory 2-Compound Pit Stop Rule",
+        "badge": "Strategy Core",
+        "explanation": "In a dry Grand Prix, every driver MUST use at least TWO different dry tire specifications (for example: start on Yellow Mediums, pit for White Hards). That makes at least ONE pit stop mandatory! You cannot pit only on the last lap without changing compounds, or run the whole race on one set. (If it rains and anyone uses Green Intermediates or Blue Wets, this 2-compound rule is waived.)",
+        "keyTakeaway": "Watch the colored tire badges next to every driver's name—it tells you who still needs to pit."
+      },
+      {
+        "title": "Inside a 2-Second Pit Stop",
+        "badge": "Choreography",
+        "explanation": "When a driver hears 'Box, box', they hit the 80 km/h Pit Limiter at the white pit-entry line. Twenty mechanics wait in the pit box: 2 jack operators lift front & rear simultaneously, 12 tire crew members (3 per corner: gun off, old wheel off, new wheel on) swap four center-lock wheels in ~1.8 to 2.4 seconds, and 2 stabilizers steady the car. An automated overhead traffic light turns green once all four wheel guns register full torque.",
+        "keyTakeaway": "Even though changing tires takes 2 seconds, driving through the slower pit lane costs ~20–24 seconds total vs track speed."
+      },
+      {
+        "title": "The Undercut vs The Overcut",
+        "badge": "Chess Match",
+        "explanation": "If Car B is stuck behind Car A and can't pass on track: 1) UNDERCUT: Car B pits 1–2 laps EARLIER for fresh grippy tires, sets a blistering 'out-lap', and jumps ahead when Car A pits a lap later on worn rubber! 2) OVERCUT: Car A stays out in clean air while Car B pits into slower midfield traffic or struggles to warm cold Hard tires—Car A builds enough gap to pit later and emerge ahead.",
+        "keyTakeaway": "Undercut = pit first for fresh tire speed. Overcut = stay out in clean air while rivals hit traffic."
+      },
+      {
+        "title": "The 'Cheap' Safety Car Pit Stop",
+        "badge": "Lucky Break",
+        "explanation": "Under normal green flags, a pit stop loses ~22 seconds. Under a Virtual Safety Car (VSC) or full Safety Car, everyone on track must drive ~40% slower—so pitting only loses ~11 seconds! Teams constantly pray for a Safety Car during their pit window to get a 'free' half-price pit stop.",
+        "keyTakeaway": "Safety Cars erase gaps and reward drivers who haven't pitted yet."
+      }
+    ]
+  },
+  {
+    "id": "overtaking",
+    "number": "06",
+    "title": "Overtaking, DRS & Racing Etiquette",
+    "tagline": "Dirty air, tow physics, DRS zones, and who owns the corner.",
+    "readTime": "3 min read",
+    "topics": [
+      {
+        "title": "Slipstream (Tow) vs Dirty Air",
+        "badge": "Aerodynamics",
+        "explanation": "On straights, the lead car punches a hole in the air—following closely in that low-pressure 'slipstream' reduces drag on the chasing car, giving a +10 km/h tow. However, inside corners, that same swirling wake ('dirty air') starves the chasing car's wings and floor of clean airflow, causing understeer and tire overheating.",
+        "keyTakeaway": "Close gaps on the straight with the tow; manage dirty air through fast corners."
+      },
+      {
+        "title": "How DRS Works",
+        "badge": "Overtaking Aid",
+        "explanation": "To help cars overcome dirty air, F1 introduced DRS (Drag Reduction System). At designated Detection Lines before long straights, sensors measure the gap between cars: if the chasing car is within 1.000 second (even if the lead car is a lapped backmarker!), a light flashes on the steering wheel. Entering the DRS Activation Zone, the driver presses a button and the rear wing's upper flap pivots flat, adding +15–20 km/h. Touching the brake snaps it shut instantly.",
+        "keyTakeaway": "DRS is disabled on Lap 1 (or after a Safety Car restart) for 1–2 laps, and disabled in wet conditions."
+      },
+      {
+        "title": "Defending Rules, Apex Rights & Track Limits",
+        "badge": "Fair Racing",
+        "explanation": "A defending driver may make ONLY ONE defensive move on a straight (no weaving) and must always leave at least 'a car's width' when a rival is significantly alongside at the apex. Meanwhile, white painted lines define the track boundary ('track limits'): if all four wheels cross the white line completely, the lap is deleted in Qualifying, and 4 violations in a race trigger a 5-second penalty.",
+        "keyTakeaway": "All four wheels over the white line = track limits violation."
+      }
+    ]
+  },
+  {
+    "id": "flags-penalties",
+    "number": "07",
+    "title": "Flags, Safety Cars & Penalties",
+    "tagline": "Decoding every marshal signal, VSC, and steward verdict.",
+    "readTime": "3 min read",
+    "topics": [
+      {
+        "title": "Every Track Flag You'll See",
+        "badge": "Safety Signals",
+        "explanation": "Digital LED trackside panels and marshals wave colored flags that override everything else:",
+        "keyTakeaway": "Never overtake under Yellow flags—it triggers severe grid/time penalties.",
+        "examples": [
+          "GREEN: Track clear, full racing speed.",
+          "SINGLE YELLOW: Hazard beside track — slow down, NO overtaking.",
+          "DOUBLE WAVED YELLOW: Hazard blocking track or marshals on asphalt — slow down significantly, be ready to stop.",
+          "RED FLAG: Session stopped immediately (big crash or monsoon) — everyone returns slowly to pit lane.",
+          "BLUE FLAG: Shown to slower lapped cars — you must let the faster car behind pass within 3 marshal sectors.",
+          "BLACK & WHITE: Final unsportsmanlike warning (like a football yellow card).",
+          "BLACK & ORANGE ('Meatball'): Loose bodywork/danger — pit immediately for repairs.",
+          "BLACK FLAG: Instant disqualification!"
+        ]
+      },
+      {
+        "title": "Virtual Safety Car (VSC) vs Physical Safety Car",
+        "badge": "Neutralization",
+        "explanation": "For smaller stops where debris can be cleared quickly, Race Control deploys a VSC: no physical car enters; instead, drivers must stay above a target slow delta time on their steering wheel, freezing exact gaps between cars. For major crashes, the physical Safety Car enters at ~200+ km/h, bunching the entire pack into a single train while marshals work safely. Before restarting, lapped cars are usually waved past to unlap themselves.",
+        "keyTakeaway": "VSC preserves existing gaps; full Safety Car wipes out a 20-second lead to zero!"
+      },
+      {
+        "title": "Every Time & Grid Penalty Explained",
+        "badge": "Stewards",
+        "explanation": "Minor infractions (track limits, unsafe pit release, causing a mild collision) earn 5-second or 10-second penalties: either you sit stationary for 5/10s in your pit box BEFORE mechanics touch the car, or the seconds are added to your final race time. Serious breaches earn a Drive-Through (drive through pit lane at 80 km/h without stopping) or 10-sec Stop-and-Go. Drivers also accumulate Penalty Points—12 points in 12 months triggers an automatic 1-race ban.",
+        "keyTakeaway": "5s/10s penalties hurt most if you cross the finish line in a tight pack—a 5s penalty can drop you from P3 to P8!"
+      }
+    ]
+  },
+  {
+    "id": "watch-guide",
+    "number": "08",
+    "title": "How to Read the TV Screen & Timing",
+    "tagline": "Decode the timing tower, colored sectors, and pit-wall radio.",
+    "readTime": "3 min read",
+    "topics": [
+      {
+        "title": "Reading the Left Timing Tower",
+        "badge": "TV Graphics",
+        "explanation": "The vertical leaderboard on the left of the TV screen packs massive information: Position (1–20), Team Color Bar, 3-letter Driver Code (VER, HAM, NOR, LEC), Tire Compound Letter (S / M / H / I / W), and Gaps. 'INTERVAL' shows the time gap to the car directly in front of them; 'LEADER' shows total gap behind P1. 'PIT' means they are in the pit lane; 'OUT' means retired (DNF).",
+        "keyTakeaway": "Look at 'INTERVAL' to see which battles are within 1.0 second (DRS range!)."
+      },
+      {
+        "title": "Purple, Green & Yellow Sector Times",
+        "badge": "Qualifying Clues",
+        "explanation": "Every circuit is divided into 3 timing sectors (S1, S2, S3). During Qualifying or fastest-lap hunts, colored boxes flash under drivers' names: PURPLE = Fastest sector set by ANY driver in the whole session (track record pace!). GREEN = The driver's own personal best sector. YELLOW = Slower than their own previous best.",
+        "keyTakeaway": "Three purple sectors in Q3 almost always equals Pole Position!"
+      },
+      {
+        "title": "Points Table & Championship Tie-Breakers",
+        "badge": "Scoring",
+        "explanation": "Grand Prix points go to the Top 10 finishers: 1st = 25, 2nd = 18, 3rd = 15, 4th = 12, 5th = 10, 6th = 8, 7th = 6, 8th = 4, 9th = 2, 10th = 1. (Finishing P11–P20 earns 0 points!) If two drivers end the season tied on exact points, the champion is decided by 'countback': whoever won more Grands Prix takes the title (then most 2nd places, 3rds, etc.).",
+        "keyTakeaway": "Finishing P10 scores 1 precious point; P11 scores zero—which is why midfield battles for P10 are fierce."
+      },
+      {
+        "title": "Essential Pit-Wall Radio Phrases",
+        "badge": "Radio Decode",
+        "explanation": "When you hear team radio during the broadcast, here is what they really mean:",
+        "keyTakeaway": "Engineers speak in coded plans ('Plan A/B/C') so rival teams listening to public radio can't steal strategy.",
+        "examples": [
+          "'Box, box' — Pit on this lap! (From German 'Boxenstopp' / pit box).",
+          "'Box to overtake' / 'Opposite' — Do the opposite of the car ahead (if they stay out, pit; if they pit, stay out).",
+          "'Lift and coast' — Ease off throttle 50m before braking to save fuel or cool overheating brakes.",
+          "'Manage the delta' — Match a target lap time without pushing tires too hard.",
+          "'Multi-21' / 'Hold position' — Do not race your teammate; bring both cars home safely."
+        ]
+      }
+    ]
+  }
+]

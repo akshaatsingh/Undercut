@@ -1,36 +1,149 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Undercut — PITWALL Interactive Formula 1 Guide
+
+> **Everything about Formula 1 in one interactive web experience** — featuring real 3D constructor cars, an exploded 13-part 3D chassis dissection, a beginner-friendly 8-lesson guide, live current-season championship standings, a Natural Earth 24-circuit world map, interactive tire & steering wheel labs, and team dossiers.
+
+[![Next.js](https://img.shields.io/badge/Next.js-16.4.6-000000?logo=next.js&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.3.0-149ECA?logo=react&logoColor=white)](https://react.dev/)
+[![Three.js](https://img.shields.io/badge/Three.js-0.187-000000?logo=threedotjs&logoColor=white)](https://threejs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
+---
+
+## Visual Tour & Screenshots
+
+### 1. Hero 3D Constructor Showcase
+Switch seamlessly between all **10 Formula 1 teams** with live theme adaptation across the HUD, telemetry cards, and dedicated 3D liveries — backed by 5 real `.glb` 3D constructor models (Red Bull RB22, Ferrari SF-25, McLaren MCL39, Mercedes W14, and Sauber C42) plus procedural team variants.
+
+![PITWALL Hero 3D Car Livery Showcase](docs/screenshots/hero-3d-livery.png)
+
+---
+
+### 2. Exploded 3D Car Anatomy & Component Cost Dissection
+Inspect **13 interactive car assemblies** (Front Wing, Nose Cone, Halo, Cockpit & Monocoque, Sidepods, Floor & Diffuser, Rear Wing & DRS, Power Unit, Brakes, and more). Selecting any component lifts and illuminates the corresponding 3D assembly while ghosting the surrounding bodywork, accompanied by aerodynamic/mechanical breakdowns, materials, weights, performance impact, and cost estimates. Includes constructor switcher (`Red Bull Racing Car`, `Ferrari`, `McLaren`, `Mercedes`, `Sauber / Audi`) and keyboard arrow navigation.
+
+![Exploded 3D Car Anatomy](docs/screenshots/car-anatomy-3d.png)
+
+---
+
+### 3. New to F1 — 8-Lesson Interactive Beginner Masterclass
+Clicking **New to F1** in the top bar opens a dedicated in-page workspace view covering zero-prerequisite fundamentals: *What is Formula 1?* (T-cam identification, WDC vs. WCC), *Inside a Race Weekend*, *Q1/Q2/Q3 Qualifying*, *Race Day*, *Pit Stops & Undercut Strategy*, *Overtaking*, *FIA Flags*, and *How to Read the Live TV Timing Tower* — complete with instant topic search.
+
+![New to F1 Complete Guide](docs/screenshots/new-to-f1-guide.png)
+
+---
+
+### 4. Live Current-Season Championship Standings & Telemetry
+Powered by unauthenticated public F1 endpoints (**Jolpica-F1** & **OpenF1**) via the internal `/api/f1` route with 60-second caching and one-click manual refresh (**zero API keys required**). Displays:
+- **Next Grand Prix Live Countdown** (circuit, country, days/hours/minutes)
+- **Latest Race Classification Podium** (P1–P3 winners, constructors, intervals/times)
+- **Drivers' & Constructors' Championship Leaderboards** with wins and progress bars
+- **Title Contenders Points Progression Chart** across season rounds
+
+![Live Current-Season Championship Standings](docs/screenshots/live-standings.png)
+
+---
+
+### 5. Natural Earth 24-Circuit World Championship Map
+An interactive **Natural Earth geographic projection** spanning 176 territories (`d3-geo` + `world-atlas` + `topojson-client`) with curved great-circle logistics routes, continent filters (*All*, *Europe*, *Americas*, *Middle East*, *Asia-Pacific*), and clickable circuit pins displaying track distance, lap count, corners, lap records, and past winners.
+
+![World Championship Calendar Map](docs/screenshots/world-circuits-map.png)
+
+---
+
+## Key Features
+
+- **In-Page View Switcher & Chapter Navigation**: Stay in flow on the main landing scroll (*Hero*, *F1 in 60s*, *Car Anatomy*) or jump directly into dedicated focused workspaces via the top pill navbar or `Explore` drawer (*New to F1*, *Steering Wheel*, *Tires*, *Tracks*, *Standings*, *Drivers*, *Teams*, *Timeline*, *Present & Future*, *Glossary & Quiz*).
+- **Dynamic Constructor Theming (`TeamThemeContext`)**: Selecting any of the 10 teams from the Hero selector, floating Team Sidebar badge, or Dossier updates accent colors, CSS theme tokens, active 3D chassis, and contextual stats globally.
+- **Dedicated Constructor Dossier Pages (`/teams/[id]`)**: Deep-dive pages per team featuring 3D car inspection (`TeamCarCanvas`), driver profiles, chassis specs, and team history.
+- **Performance-First 3D Rendering**: Uses viewport visibility detection (`useViewportActive` + `LazyCanvasShell`) and capped pixel ratios (`dpr`) to pause off-screen WebGL canvases and keep scrolling responsive.
+- **Zero-Secret Public Architecture**: No private API keys or third-party auth tokens are required to run or host the app. Live standings fetch from public Jolpica-F1 & OpenF1 APIs server-side with automatic fallback resilience.
+
+---
+
+## Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Framework** | Next.js `16.4.6` (App Router, `cacheComponents: true`), React `19.3.0`, TypeScript `5` |
+| **3D & WebGL** | Three.js `0.187.0`, `@react-three/fiber` `9.8.2`, `@react-three/drei` `10.7.9` |
+| **Data Visualization & Maps** | `d3-geo` `3.1.2`, `topojson-client` `3.1.0`, `world-atlas` `2.0.2` |
+| **Styling & Motion** | Tailwind CSS `4.3.3`, Framer Motion `14.14.0`, GSAP `3.15.1`, Lucide React |
+| **Live F1 Data** | Public Jolpica-F1 (`api.jolpi.ca/ergast/f1`) & OpenF1 (`api.openf1.org/v1`) REST APIs |
+
+---
+
+## Project Structure
+
+```text
+f1-guide/
+├── docs/
+│   └── screenshots/              # Verified UI screenshots used in documentation
+├── public/
+│   └── models/                   # 3D GLB assets (rb22, ferrari, mclaren, mercedes, sauber-audi)
+├── scripts/
+│   └── download-team-models.mjs  # Optional Sketchfab CLI helper (reads process.env.SKETCHFAB_TOKEN)
+├── src/
+│   ├── app/
+│   │   ├── api/f1/route.ts       # Live F1 standings API route (public endpoints, 60s cache + refresh)
+│   │   ├── teams/[id]/page.tsx   # Dynamic team dossier route
+│   │   ├── globals.css           # Global theme tokens & Tailwind v4 setup
+│   │   ├── layout.tsx            # Root shell (Navbar, Sidebars, ScrollProvider)
+│   │   └── page.tsx              # Home page shell
+│   ├── components/
+│   │   ├── layout/               # Navbar, ChaptersSidebar, TeamSidebar, TeamThemeContext, HomePageShell
+│   │   ├── sections/             # Hero, NewToF1, CarAnatomy, Standings, Tracks, Tires, SteeringWheel, etc.
+│   │   ├── three/                # R3F canvases & 3D car/wheel/tire/powertrain renderers
+│   │   └── ui/                   # Modals & social icon helpers
+│   ├── data/                     # Curated JSON datasets (car-parts, tracks, teams, drivers, new-to-f1, etc.)
+│   ├── hooks/                    # Viewport activity hook for pausing off-screen canvases
+│   ├── lib/                      # f1Api live client, rb22Loader model normalization, data loaders
+│   └── types/                    # TypeScript interfaces
+├── next.config.ts
+└── package.json
+```
+
+---
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+- **Node.js 20+** and **npm**
+
+### Local Development
 
 ```bash
+# 1. Clone the repository
+git clone https://github.com/akshaatsingh/Undercut.git
+cd Undercut
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production Build & Lint
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+npm run start
+```
 
-## Learn More
+### Environment Variables & Secrets
+- **Running / Hosting the App**: **No `.env` file or API keys are required.** Live standings use unauthenticated public F1 endpoints.
+- **Optional Model Downloader (`scripts/download-team-models.mjs`)**: All `.glb` models are already included in `public/models/`. Only if you choose to re-download Sketchfab sources via `scripts/download-team-models.mjs`, pass your own token at runtime via the `SKETCHFAB_TOKEN` environment variable — never commit `.env*` files or tokens (`.gitignore` excludes `.env*` by default).
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 3D Model & Data Attributions
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Red Bull RB22 (`public/models/rb22.glb`)**: *"2026 Redbull RB22"* by **Tyler_Dave** — licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Ferrari SF-25 (`public/models/ferrari.glb`)**: *"Ferrari SF-25"* by **Abu Saif** (sourced via `jklin6632-dot/f1-aero`) — licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **McLaren MCL39 (`public/models/mclaren.glb`)**: *"F1 2025 McLaren MCL39"* chassis by **shunqi** (sourced via `KhazP/librecorsa`), enhanced with UV-mapped decals, carbon weave, wheel covers & tire sidewalls — licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Mercedes AMG W14 (`public/models/mercedes.glb`)**: *"F1 2023 Mercedes AMG W14 E Performance S1"* by **MattsActuallyUsefulModels** — licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- **Sauber / Alfa Romeo C42 (`public/models/sauber-audi.glb`)**: *"Alfa Romeo C42"* (sourced via `markste-in/c42`) — **WTFPL**.
+- **Geography & Live Timing Data**: Natural Earth vector boundaries via `world-atlas`; live Formula 1 championship tables and race results via **Jolpica-F1** and **OpenF1**.

@@ -1,0 +1,158 @@
+{
+  "glossary": [
+    {
+      "term": "Undercut",
+      "category": "Strategy",
+      "definition": "Pitting a lap earlier than a rival ahead so fresh tires let you set a blistering out-lap and leapfrog them when they pit next lap."
+    },
+    {
+      "term": "Overcut",
+      "category": "Strategy",
+      "definition": "Staying out on track in clean air while rivals pit into slower traffic or struggle to warm up cold hard tires."
+    },
+    {
+      "term": "Dirty Air",
+      "category": "Aerodynamics",
+      "definition": "Turbulent, lower-energy wake shed behind a leading car that robs the chasing car's front wing and floor of downforce."
+    },
+    {
+      "term": "Parc Fermé",
+      "category": "Regulations",
+      "definition": "Strict lockdown period from Qualifying onward where teams cannot make major mechanical or setup changes without a pit-lane start penalty."
+    },
+    {
+      "term": "Porpoising",
+      "category": "Aerodynamics",
+      "definition": "High-speed vertical bouncing when a ground-effect floor stalls at peak downforce, snaps back up, then seals again."
+    },
+    {
+      "term": "Marbles",
+      "category": "Operations",
+      "definition": "Shredded balls of hot rubber thrown off the racing line that reduce grip dramatically if a driver runs wide onto them."
+    },
+    {
+      "term": "Virtual Safety Car (VSC)",
+      "category": "Regulations",
+      "definition": "Neutralizes the race digitally without deploying the physical Safety Car—drivers must match a slower delta lap time sector by sector."
+    },
+    {
+      "term": "Slipstream / Tow",
+      "category": "Aerodynamics",
+      "definition": "Driving closely in the low-pressure air pocket punched by the car ahead on a straight to gain extra top speed."
+    },
+    {
+      "term": "Graining",
+      "category": "Operations",
+      "definition": "When cold or sliding rubber tears slightly and rolls into ripples across the tread, temporarily hurting grip until worn smooth."
+    },
+    {
+      "term": "Blistering",
+      "category": "Operations",
+      "definition": "Sub-surface overheating inside the tire carcass that forms gas pockets and causes chunks of tread rubber to tear away."
+    },
+    {
+      "term": "Apex",
+      "category": "Operations",
+      "definition": "The innermost geometric or racing-line clipping point of a corner where the car transitions from braking/turning to acceleration."
+    },
+    {
+      "term": "Box, Box",
+      "category": "Strategy",
+      "definition": "Traditional pit-wall radio call instructing the driver to enter the pit lane ('box' derived from German 'Boxenstopp' / pit box)."
+    },
+    {
+      "term": "Ground Effect",
+      "category": "Aerodynamics",
+      "definition": "Using shaped Venturi tunnels underneath the car floor to accelerate air and create strong suction toward the asphalt."
+    },
+    {
+      "term": "Track Limits",
+      "category": "Regulations",
+      "definition": "White boundary lines defining the circuit; crossing with all four wheels repeatedly triggers a 5-second time penalty."
+    },
+    {
+      "term": "Lift and Coast",
+      "category": "Strategy",
+      "definition": "Lifting off the throttle 50–100m before the braking zone to save fuel, cool brakes/PU, and harvest MGU-K energy."
+    },
+    {
+      "term": "Brake-by-Wire",
+      "category": "Operations",
+      "definition": "Electronic system blending hydraulic rear brake pressure with MGU-K harvesting resistance for consistent pedal feel."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Which subsystem generates up to 60% of a modern ground-effect F1 car's total downforce?",
+      "options": [
+        "Front Wing cascades",
+        "Underbody Venturi Floor & Diffuser",
+        "Rear Wing DRS flap",
+        "Sidepod cooling louvers"
+      ],
+      "correctIndex": 1,
+      "explanation": "Twin Venturi tunnels built into the underbody floor generate roughly 55–60% of total downforce with minimal drag."
+    },
+    {
+      "id": "q2",
+      "question": "How close must a chasing car be at the detection point to activate DRS?",
+      "options": [
+        "Within 3.0 seconds",
+        "Within 2.0 seconds",
+        "Within 1.0 second",
+        "Within 0.5 seconds"
+      ],
+      "correctIndex": 2,
+      "explanation": "A gap of 1.000 second or less at the detection line unlocks DRS in the following activation zone."
+    },
+    {
+      "id": "q3",
+      "question": "What does a Blue Flag tell a driver during a Formula 1 Grand Prix?",
+      "options": [
+        "Standing water on track ahead",
+        "A faster car is about to lap them and they must yield",
+        "Pit lane is closed",
+        "Final lap of the race"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ignored blue flags within three marshalling sectors result in time penalties for impeding a lapping leader."
+    },
+    {
+      "id": "q4",
+      "question": "Which Pirelli sidewall color indicates the fastest, softest dry slick compound?",
+      "options": [
+        "White",
+        "Yellow",
+        "Red",
+        "Green"
+      ],
+      "correctIndex": 2,
+      "explanation": "Red marks the Soft slick (maximum grip, shortest stint), Yellow is Medium, and White is Hard."
+    },
+    {
+      "id": "q5",
+      "question": "What is the 'undercut' strategy?",
+      "options": [
+        "Pitting earlier than a rival to gain pace on fresh tires",
+        "Lowering rear wing angle in Qualifying",
+        "Skipping a pit stop entirely",
+        "Shaving rubber off the front tires"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pitting first gives you fresh rubber for a rapid out-lap while the rival stays on worn tires."
+    },
+    {
+      "id": "q6",
+      "question": "What material is the F1 Halo cockpit protection structure forged from?",
+      "options": [
+        "6061 Aluminum",
+        "Grade-5 Titanium (Ti-6Al-4V)",
+        "Stainless Steel",
+        "Magnesium Alloy"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Halo is machined from aerospace Grade-5 Titanium to withstand 125 kN (~12.7 tonnes) of static load."
+    }
+  ]
+}

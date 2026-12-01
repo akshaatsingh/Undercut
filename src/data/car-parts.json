@@ -1,0 +1,275 @@
+[
+  {
+    "id": "front-wing",
+    "index": 1,
+    "name": "Front Wing",
+    "subtitle": "Aerodynamic Spearhead & Flow Conditioner",
+    "category": "Aerodynamics & Bodywork",
+    "purpose": "Generates roughly 25–30% of the car's total downforce while shaping airflow around the turbulent front tires and toward the Venturi floor.",
+    "howItWorks": "Multi-element carbon fiber cascades accelerate air underneath the wing to create a low-pressure zone, pulling the front axle into the asphalt while endplates steer outwash cleanly away from the wheels.",
+    "materials": "High-modulus carbon fiber prepreg with Nomex honeycomb core and titanium skid inserts.",
+    "weight": "~9.5 kg (complete assembly)",
+    "performanceImpact": "Determines front-end turn-in bite; a 1% loss in front wing efficiency costs ~0.25s per lap in high-speed corners.",
+    "estimatedCostUsd": 175000,
+    "costRangeLabel": "$150,000 – $200,000 (approx. estimate)",
+    "telemetryStat": {
+      "label": "Peak Load",
+      "value": "~320 kgf @ 300 km/h"
+    },
+    "focusTarget": [0, 0.16, 2.55],
+    "cameraPosition": [2.05, 0.92, 4.15],
+    "xrayShell": false
+  },
+  {
+    "id": "nose-cone",
+    "index": 2,
+    "name": "Nose Cone",
+    "subtitle": "Deformable Crash Structure & Aero Pylon",
+    "category": "Chassis & Safety",
+    "purpose": "Connects the front wing to the survival cell and acts as the primary sacrificial energy absorber in a frontal impact.",
+    "howItWorks": "Engineered with progressive crushable carbon-composite layers that decelerate the chassis safely during FIA crash tests while keeping a slim cross-section for clean under-chassis airflow.",
+    "materials": "Carbon fiber / Kevlar weave over crushable aluminum & Aramid honeycomb.",
+    "weight": "~6.5 kg",
+    "performanceImpact": "Houses driver cooling ducts and ballast mounting; shorter, sculpted noses reduce drag and feed cleaner air to the floor.",
+    "estimatedCostUsd": 85000,
+    "costRangeLabel": "$70,000 – $100,000 (approx. estimate)",
+    "telemetryStat": {
+      "label": "FIA Crash Load",
+      "value": "40G+ Energy Absorption"
+    },
+    "focusTarget": [0, 0.34, 1.95],
+    "cameraPosition": [1.85, 0.98, 3.35],
+    "xrayShell": false
+  },
+  {
+    "id": "halo",
+    "index": 3,
+    "name": "Halo",
+    "subtitle": "Grade-5 Titanium Cockpit Protection",
+    "category": "Chassis & Safety",
+    "purpose": "Deflects flying debris, wheels, and barriers away from the driver's helmet without obstructing forward peripheral vision.",
+    "howItWorks": "Three-point structural titanium hoop bolted directly into the carbon monocoque hardpoints, wrapped in a thin aerodynamic carbon fairing to minimize drag.",
+    "materials": "Aerospace Grade-5 Titanium (Ti-6Al-4V) with carbon aero shroud.",
+    "weight": "~9.0 kg (7 kg structure + fairing)",
+    "performanceImpact": "Withstands 125 kN vertical load (over 12 metric tons); adds negligible aero drag while saving lives in high-speed rollovers.",
+    "estimatedCostUsd": 18000,
+    "costRangeLabel": "$15,000 – $22,000 (approx. estimate)",
+    "telemetryStat": {
+      "label": "Static Load Rating",
+      "value": "125 kN (~12.7 tonnes)"
+    },
+    "focusTarget": [0, 0.78, 0.56],
+    "cameraPosition": [1.45, 1.38, 1.65],
+    "xrayShell": false
+  },
+  {
+    "id": "cockpit-monocoque",
+    "index": 4,
+    "name": "Cockpit & Monocoque",
+    "subtitle": "Carbon Survival Cell & Driver Sanctuary",
+    "category": "Chassis & Safety",
+    "purpose": "Forms the ultra-stiff central tub housing the driver, fuel cell, and front suspension mountings, surviving extreme impacts intact.",
+    "howItWorks": "Autoclave-cured over 500 hours from up to 12 layers of carbon fiber and Zylon anti-intrusion panels. The driver sits reclined in a custom-molded carbon seat with a six-point harness.",
+    "materials": "Toray T1100G carbon fiber, Zylon ballistic panels, Nomex core.",
+    "weight": "~58 kg (bare survival cell)",
+    "performanceImpact": "Torsional stiffness ensures suspension geometry remains exact under 5G+ cornering forces.",
+    "estimatedCostUsd": 650000,
+    "costRangeLabel": "$550,000 – $750,000 (approx. estimate)",
+    "telemetryStat": {
+      "label": "Lateral Impact",
+      "value": "50G Rated Tub"
+    },
+    "focusTarget": [0, 0.58, 0.42],
+    "cameraPosition": [1.9, 1.48, 1.05],
+    "xrayShell": false
+  },
+  {
+    "id": "sidepods",
+    "index": 5,
+    "name": "Sidepods",
+    "subtitle": "Radiator Packaging & Downwash Sculpting",
+    "category": "Aerodynamics & Bodywork",
+    "purpose": "Channel cooling air to the power unit radiators and intercoolers while guiding exterior airflow cleanly toward the rear diffuser.",
+    "howItWorks": "Deep undercuts beneath the inlets create high-speed channels feeding the rear coke-bottle region, while top downwash ramps seal the edges of the Venturi floor.",
+    "materials": "Ultra-thin autoclave carbon fiber skin with Zylon side-impact spars.",
+    "weight": "~11 kg (left & right bodywork)",
+    "performanceImpact": "Balances engine cooling reliability against aerodynamic drag; tight packaging yields major rear-downforce gains.",
+    "estimatedCostUsd": 140000,
+    "costRangeLabel": "$120,000 – $165,000 (approx. estimate)",
+    "telemetryStat": {
+      "label": "Cooling Airflow",
+      "value": "~1,200 L/sec @ Vmax"
+    },
+    "focusTarget": [0.54, 0.44, -0.1],
+    "cameraPosition": [2.55, 1.08, 0.55],
+    "xrayShell": false
+  },
+  {
+    "id": "floor-diffuser",
+    "index": 6,
+    "name": "Floor & Diffuser",
+    "subtitle": "Ground-Effect Venturi Tunnels",
+    "category": "Aerodynamics & Bodywork",
+    "purpose": "Generates up to 60% of the car's total downforce through ground-effect suction with far less drag than wings.",
+    "howItWorks": "Twin sculpted Venturi tunnels accelerate air beneath the car to a low-pressure throat before expanding cleanly through the rear diffuser, literally sucking the chassis to the track.",
+    "materials": "Carbon fiber composite, titanium skid blocks, legal permaglass/wood plank.",
+    "weight": "~28 kg",
+    "performanceImpact": "Most sensitive aero surface on the car; ride-height changes of just 2 mm can dramatically shift the center of pressure.",
+    "estimatedCostUsd": 225000,
+    "costRangeLabel": "$180,000 – $270,000 (approx. estimate)",
+    "telemetryStat": {
+      "label": "Downforce Share",
+      "value": "~55–60% of Total"
+    },
+    "focusTarget": [0, 0.14, -0.95],
+    "cameraPosition": [2.45, 0.48, -2.05],
+    "xrayShell": false
+  },
+  {
+    "id": "rear-wing-drs",
+    "index": 7,
+    "name": "Rear Wing & DRS / Active Aero",
+    "subtitle": "Drag-Reduction Flap & Rear Balance",
+    "category": "Aerodynamics & Bodywork",
+    "purpose": "Produces rear-axle stability in corners and opens on straights via a hydraulic actuator to shed drag for overtaking.",
+    "howItWorks": "A twin-plane upper element pairs with a lower beam wing. When DRS / active straight-mode engages, the upper flap pivots flat, cutting aerodynamic drag by ~20–25% and adding 12–18 km/h of top speed.",
+    "materials": "High-modulus carbon fiber, titanium swan-neck pylon, hydraulic actuator.",
+    "weight": "~8.0 kg",
+    "performanceImpact": "Tuned circuit-by-circuit from razor-thin Monza specs to maximum-camber Monaco specs.",
+    "estimatedCostUsd": 135000,
+    "costRangeLabel": "$110,000 – $160,000 (approx. estimate)",
+    "telemetryStat": {
+      "label": "Speed Delta",
+      "value": "+14 to +20 km/h"
+    },
+    "focusTarget": [0, 0.82, -2.2],
+    "cameraPosition": [2.15, 1.32, -3.65],
+    "xrayShell": false
+  },
+  {
+    "id": "power-unit",
+    "index": 8,
+    "name": "Power Unit",
+    "subtitle": "1.6L V6 Turbo Hybrid (ICE, MGU-K, ERS)",
+    "category": "Power Unit & Drivetrain",
+    "purpose": "Converts fuel and recovered kinetic/thermal energy into over 1,000 horsepower at >50% thermal efficiency — the most efficient combustion engine ever built.",
+    "howItWorks": "A 1.6L turbocharged V6 ICE revs up to 15,000 RPM, paired with an Energy Recovery System (ERS): the MGU-K harvests braking energy into a high-voltage lithium-ion Energy Store and deploys electrical boost directly to the crankshaft (expanded up to ~350 kW electrical output in 2026 regs as MGU-H is phased out).",
+    "materials": "Beryllium-free aluminum block, Inconel exhaust headers, titanium valves, Li-ion cells.",
+    "weight": "151 kg (minimum FIA PU weight)",
+    "performanceImpact": "Determines straight-line punch, fuel consumption, and energy deployment strategy across every lap.",
+    "estimatedCostUsd": 10500000,
+    "costRangeLabel": "$9.0M – $12.0M per season lease/unit (approx. estimate)",
+    "telemetryStat": {
+      "label": "Thermal Efficiency",
+      "value": ">52% (1,000+ HP)"
+    },
+    "focusTarget": [0, 0.44, -0.78],
+    "cameraPosition": [2.05, 1.25, -1.25],
+    "xrayShell": true
+  },
+  {
+    "id": "brakes",
+    "index": 9,
+    "name": "Brakes (Carbon Discs)",
+    "subtitle": "1,000°C Carbon-Carbon Deceleration",
+    "category": "Brakes, Suspension & Wheels",
+    "purpose": "Halts an 800 kg car from 330 km/h to 70 km/h in roughly 2.2 seconds, subjecting drivers to over 5.5G of deceleration.",
+    "howItWorks": "Carbon-carbon discs and pads packed with over 1,000 micro-drilled cooling holes bite inside 6-piston billet aluminum-lithium monoblock calipers, coordinated by an electronic brake-by-wire rear system.",
+    "materials": "Carbon-carbon composite rotors/pads, aluminum-lithium calipers, titanium pistons.",
+    "weight": "~2.6 kg per corner (rotor + caliper)",
+    "performanceImpact": "Operates optimally between 400°C and 1,000°C; glowing cherry-red under heavy braking zones.",
+    "estimatedCostUsd": 160000,
+    "costRangeLabel": "$140,000 – $190,000 per season allocation (approx. estimate)",
+    "telemetryStat": {
+      "label": "Peak Braking",
+      "value": "5.5G+ @ 1,000°C"
+    },
+    "focusTarget": [0.76, 0.32, 1.66],
+    "cameraPosition": [1.85, 0.56, 2.35],
+    "xrayShell": false
+  },
+  {
+    "id": "suspension",
+    "index": 10,
+    "name": "Suspension",
+    "subtitle": "Carbon Double-Wishbone Push/Pullrod",
+    "category": "Brakes, Suspension & Wheels",
+    "purpose": "Maintains exact tire contact patch angles and stabilizes the aerodynamic floor platform over kerbs and bumps.",
+    "howItWorks": "Aerofoil-shaped carbon wishbones articulate via pushrods or pullrods into inboard torsion bars, heave springs, and dampers tucked cleanly inside the chassis to reduce drag.",
+    "materials": "High-strength carbon fiber tubes, titanium flexures, magnesium uprights.",
+    "weight": "~16 kg (front & rear assemblies)",
+    "performanceImpact": "Controls anti-dive and anti-squat, protecting Venturi floor stability under braking and acceleration.",
+    "estimatedCostUsd": 190000,
+    "costRangeLabel": "$160,000 – $220,000 (approx. estimate)",
+    "telemetryStat": {
+      "label": "Lateral Cornering",
+      "value": "5.5G+ Peak Load"
+    },
+    "focusTarget": [0.46, 0.38, 1.6],
+    "cameraPosition": [1.68, 0.88, 2.45],
+    "xrayShell": false
+  },
+  {
+    "id": "gearbox",
+    "index": 11,
+    "name": "Gearbox",
+    "subtitle": "8-Speed Seamless-Shift Carbon Cassette",
+    "category": "Power Unit & Drivetrain",
+    "purpose": "Transfers 1,000+ HP to the rear tires in sub-millisecond shifts while serving as a stressed structural spine for the rear suspension.",
+    "howItWorks": "A titanium-geared 8-speed seamless-shift cassette sits inside a structural carbon-fiber casing; the next gear pre-engages before the current disengages, eliminating torque interruption.",
+    "materials": "Carbon composite structural casing, forged steel/titanium gearset.",
+    "weight": "~42 kg",
+    "performanceImpact": "Seamless shifts save ~0.3s per lap; rear crash structure bolts straight to the gearbox tail.",
+    "estimatedCostUsd": 480000,
+    "costRangeLabel": "$400,000 – $550,000 (approx. estimate)",
+    "telemetryStat": {
+      "label": "Shift Speed",
+      "value": "< 0.05 ms Seamless"
+    },
+    "focusTarget": [0, 0.34, -1.52],
+    "cameraPosition": [1.95, 0.85, -2.55],
+    "xrayShell": true
+  },
+  {
+    "id": "wheels-tires",
+    "index": 12,
+    "name": "Wheels & Tires",
+    "subtitle": "18-Inch Forged Magnesium & Slick Rubber",
+    "category": "Brakes, Suspension & Wheels",
+    "purpose": "The sole 4 contact patches linking 1,000 horsepower and massive downforce to the asphalt.",
+    "howItWorks": "Forged magnesium BBS wheels wrapped in thermo-sensitive synthetic rubber compounds expand slightly at 100°C+, conforming into track micro-asperities for mechanical grip.",
+    "materials": "Forged magnesium alloy rims, carbon wheel covers, multi-polymer rubber.",
+    "weight": "~19.5 kg per rear wheel/tire",
+    "performanceImpact": "Tires dictate race strategy—fresh soft slicks can be 1.5–2.0s per lap faster than worn hards.",
+    "estimatedCostUsd": 45000,
+    "costRangeLabel": "$3,000/set; ~$45,000 per car/season rims (approx. estimate)",
+    "telemetryStat": {
+      "label": "Wheel Diameter",
+      "value": "18 in (457 mm)"
+    },
+    "focusTarget": [-0.78, 0.34, -1.65],
+    "cameraPosition": [-2.15, 0.72, -2.45],
+    "xrayShell": false
+  },
+  {
+    "id": "fuel-system",
+    "index": 13,
+    "name": "Fuel System",
+    "subtitle": "Kevlar Safety Bladder & Sustainable Fuel",
+    "category": "Power Unit & Drivetrain",
+    "purpose": "Safely stores up to 110 kg of high-energy fuel behind the driver and delivers it at 500 bar direct injection pressure.",
+    "howItWorks": "A tear-resistant Kevlar-reinforced rubber bladder fits tightly inside the carbon monocoque behind the seat, using internal baffles and high-pressure collector pumps to prevent fuel starvation at 5G.",
+    "materials": "Kevlar-nitrile safety bladder, titanium dry-break couplings.",
+    "weight": "~8 kg (empty bladder + pumps)",
+    "performanceImpact": "10 kg of fuel costs roughly 0.3s per lap; 2026+ 100% sustainable drop-in fuels match fossil energy density.",
+    "estimatedCostUsd": 140000,
+    "costRangeLabel": "$120,000 – $160,000 (approx. estimate)",
+    "telemetryStat": {
+      "label": "Injection Pressure",
+      "value": "500 bar Direct"
+    },
+    "focusTarget": [0, 0.44, -0.18],
+    "cameraPosition": [1.95, 1.25, -0.35],
+    "xrayShell": true
+  }
+]

@@ -1,0 +1,1651 @@
+[
+  {
+    "id": "red-bull",
+    "name": "Red Bull Racing",
+    "fullName": "Oracle Red Bull Racing",
+    "accentColor": "#E10600",
+    "secondaryColor": "#1E3A8A",
+    "liveryPaintHex": "#141B33",
+    "liveryAccentHex": "#E10600",
+    "liveryNumber": "1",
+    "base": "Milton Keynes, United Kingdom",
+    "principal": "Christian Horner",
+    "powerUnit": "Red Bull Powertrains / Honda RBPT",
+    "championships": 6,
+    "foundedYear": 2005,
+    "drivers": [
+      "Max Verstappen",
+      "Liam Lawson / Yuki Tsunoda"
+    ],
+    "notableDrivers": [
+      "Sebastian Vettel",
+      "Mark Webber",
+      "Daniel Ricciardo",
+      "Max Verstappen",
+      "Sergio Pérez"
+    ],
+    "leadership": {
+      "principal": "Christian Horner",
+      "technicalDirector": "Pierre Waché",
+      "chiefDesigner": "Craig Skinner / Enrico Balbo (Aero)",
+      "raceEngineers": [
+        "Gianpiero Lambiase (Car #1)",
+        "Richard Wood / Hugh Bird"
+      ]
+    },
+    "titlesWon": [
+      {
+        "year": 2010,
+        "category": "WCC & WDC",
+        "driver": "Sebastian Vettel",
+        "chassis": "RB6",
+        "wins": "9 Wins",
+        "clinchedAt": "Abu Dhabi (Yas Marina)"
+      },
+      {
+        "year": 2011,
+        "category": "WCC & WDC",
+        "driver": "Sebastian Vettel",
+        "chassis": "RB7",
+        "wins": "12 Wins",
+        "clinchedAt": "Suzuka / Korea"
+      },
+      {
+        "year": 2012,
+        "category": "WCC & WDC",
+        "driver": "Sebastian Vettel",
+        "chassis": "RB8",
+        "wins": "7 Wins",
+        "clinchedAt": "Interlagos (Brazil)"
+      },
+      {
+        "year": 2013,
+        "category": "WCC & WDC",
+        "driver": "Sebastian Vettel",
+        "chassis": "RB9",
+        "wins": "13 Wins",
+        "clinchedAt": "Buddh (India)"
+      },
+      {
+        "year": 2022,
+        "category": "WCC & WDC",
+        "driver": "Max Verstappen",
+        "chassis": "RB18",
+        "wins": "17 Wins",
+        "clinchedAt": "COTA / Suzuka"
+      },
+      {
+        "year": 2023,
+        "category": "WCC & WDC",
+        "driver": "Max Verstappen",
+        "chassis": "RB19",
+        "wins": "21 / 22 Wins",
+        "clinchedAt": "Suzuka / Lusail"
+      },
+      {
+        "year": 2024,
+        "category": "WDC",
+        "driver": "Max Verstappen",
+        "chassis": "RB20",
+        "wins": "9 Wins",
+        "clinchedAt": "Las Vegas Strip"
+      }
+    ],
+    "history": "Born from Jaguar Racing in 2005, Red Bull Racing reshaped modern F1 aerodynamics, winning four straight championship doubles (2010–2013) and dominating the ground-effect era with the record-shattering 21-win RB19.",
+    "liveryNote": "Matte obsidian navy blue with signature crimson bull and yellow nose accent.",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@redbullracing",
+        "url": "https://instagram.com/redbullracing"
+      },
+      {
+        "platform": "x",
+        "handle": "@redbullracing",
+        "url": "https://x.com/redbullracing"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@redbullracing",
+        "url": "https://youtube.com/@redbullracing"
+      },
+      {
+        "platform": "website",
+        "handle": "redbullracing.com",
+        "url": "https://www.redbullracing.com"
+      }
+    ],
+    "personnel": [
+      {
+        "id": "verstappen",
+        "name": "Max Verstappen",
+        "role": "Race Driver #1",
+        "category": "Driver",
+        "nationality": "Dutch",
+        "bio": "63 GP Wins · 113 Podiums · 41 Poles · 4 World Titles",
+        "image": "/images/portraits/verstappen.jpg",
+        "instagramHandle": "@maxverstappen1",
+        "instagramUrl": "https://www.instagram.com/maxverstappen1/"
+      },
+      {
+        "id": "christian-horner",
+        "name": "Christian Horner",
+        "role": "Team Principal & CEO",
+        "category": "Leadership",
+        "nationality": "British",
+        "bio": "Longest-serving F1 team principal, leading Red Bull Racing since its 2005 debut through six Constructors' titles.",
+        "image": "/images/portraits/christian-horner.jpg",
+        "instagramHandle": "@christianhorner",
+        "instagramUrl": "https://www.instagram.com/christianhorner/"
+      },
+      {
+        "id": "pierre-wache",
+        "name": "Pierre Waché",
+        "role": "Technical Director",
+        "category": "Engineer",
+        "nationality": "French",
+        "bio": "French aerodynamicist and vehicle dynamics specialist overseeing chassis performance at Milton Keynes.",
+        "image": "/images/portraits/pierre-wache.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "craig-skinner",
+        "name": "Craig Skinner",
+        "role": "Chief Designer",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Leads mechanical and chassis architecture across the ground-effect RB18–RB21 lineage.",
+        "image": "/images/portraits/craig-skinner.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "gianpiero-lambiase",
+        "name": "Gianpiero Lambiase",
+        "role": "Head of Race Engineering (Car #1)",
+        "category": "Engineer",
+        "nationality": "British-Italian",
+        "bio": "Max Verstappen's longtime race engineer guiding pit-wall strategy and radio telemetry since 2016.",
+        "image": "/images/portraits/gianpiero-lambiase.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "richard-wood",
+        "name": "Richard Wood",
+        "role": "Race Engineer (Car #2)",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Leads race-day trackside engineering and setup calibration for the second Red Bull cockpit.",
+        "image": "/images/portraits/richard-wood.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      }
+    ]
+  },
+  {
+    "id": "ferrari",
+    "name": "Ferrari",
+    "fullName": "Scuderia Ferrari HP",
+    "accentColor": "#E80020",
+    "secondaryColor": "#FFF200",
+    "liveryPaintHex": "#B80018",
+    "liveryAccentHex": "#FFF200",
+    "liveryNumber": "16",
+    "base": "Maranello, Italy",
+    "principal": "Frédéric Vasseur",
+    "powerUnit": "Ferrari",
+    "championships": 16,
+    "foundedYear": 1950,
+    "drivers": [
+      "Charles Leclerc",
+      "Lewis Hamilton"
+    ],
+    "notableDrivers": [
+      "Alberto Ascari",
+      "Juan Manuel Fangio",
+      "Niki Lauda",
+      "Gilles Villeneuve",
+      "Michael Schumacher",
+      "Kimi Räikkönen",
+      "Sebastian Vettel",
+      "Charles Leclerc"
+    ],
+    "leadership": {
+      "principal": "Frédéric Vasseur",
+      "technicalDirector": "Loïc Serra (Chassis) & Enrico Gualtieri (PU)",
+      "chiefDesigner": "Fabio Montecchi / Diego Tondi (Aero)",
+      "raceEngineers": [
+        "Bryan Bozzi (Car #16)",
+        "Riccardo Adami (Car #44)"
+      ]
+    },
+    "titlesWon": [
+      {
+        "year": 1961,
+        "category": "WCC & WDC",
+        "driver": "Phil Hill",
+        "chassis": "156 F1",
+        "wins": "5 Wins",
+        "clinchedAt": "Monza (Italy)"
+      },
+      {
+        "year": 1975,
+        "category": "WCC & WDC",
+        "driver": "Niki Lauda",
+        "chassis": "312T",
+        "wins": "6 Wins",
+        "clinchedAt": "Monza / Watkins Glen"
+      },
+      {
+        "year": 1979,
+        "category": "WCC & WDC",
+        "driver": "Jody Scheckter",
+        "chassis": "312T4",
+        "wins": "6 Wins",
+        "clinchedAt": "Monza (Italy)"
+      },
+      {
+        "year": 2000,
+        "category": "WCC & WDC",
+        "driver": "Michael Schumacher",
+        "chassis": "F1-2000",
+        "wins": "10 Wins",
+        "clinchedAt": "Suzuka / Sepang"
+      },
+      {
+        "year": 2004,
+        "category": "WCC & WDC",
+        "driver": "Michael Schumacher",
+        "chassis": "F2004",
+        "wins": "15 Wins",
+        "clinchedAt": "Hungaroring / Spa"
+      },
+      {
+        "year": 2007,
+        "category": "WCC & WDC",
+        "driver": "Kimi Räikkönen",
+        "chassis": "F2007",
+        "wins": "9 Wins",
+        "clinchedAt": "Interlagos (Brazil)"
+      },
+      {
+        "year": 2008,
+        "category": "WCC",
+        "driver": "Massa / Räikkönen",
+        "chassis": "F2008",
+        "wins": "8 Wins",
+        "clinchedAt": "Interlagos (Brazil)"
+      }
+    ],
+    "history": "The only constructor to compete in every single Formula 1 season since 1950—holding the all-time records for Constructors' titles (16), Grand Prix victories, and podiums from Maranello.",
+    "liveryNote": "Rosso Corsa crimson with Modena yellow trim and crisp white stripes.",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@scuderiaferrari",
+        "url": "https://instagram.com/scuderiaferrari"
+      },
+      {
+        "platform": "x",
+        "handle": "@ScuderiaFerrari",
+        "url": "https://x.com/ScuderiaFerrari"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@Ferrari",
+        "url": "https://youtube.com/@Ferrari"
+      },
+      {
+        "platform": "website",
+        "handle": "ferrari.com/formula1",
+        "url": "https://www.ferrari.com/en-EN/formula1"
+      }
+    ],
+    "personnel": [
+      {
+        "id": "leclerc",
+        "name": "Charles Leclerc",
+        "role": "Race Driver #16",
+        "category": "Driver",
+        "nationality": "Monégasque",
+        "bio": "8 GP Wins · 43 Podiums · 26 Poles · 0 World Titles",
+        "image": "/images/portraits/leclerc.jpg",
+        "instagramHandle": "@charles_leclerc",
+        "instagramUrl": "https://www.instagram.com/charles_leclerc/"
+      },
+      {
+        "id": "hamilton",
+        "name": "Lewis Hamilton",
+        "role": "Race Driver #44",
+        "category": "Driver",
+        "nationality": "British",
+        "bio": "105 GP Wins · 202 Podiums · 104 Poles · 7 World Titles",
+        "image": "/images/portraits/hamilton.jpg",
+        "instagramHandle": "@lewishamilton",
+        "instagramUrl": "https://www.instagram.com/lewishamilton/"
+      },
+      {
+        "id": "frederic-vasseur",
+        "name": "Frédéric Vasseur",
+        "role": "Team Principal",
+        "category": "Leadership",
+        "nationality": "French",
+        "bio": "Veteran motorsport leader spearheading Scuderia Ferrari's return to championship contention.",
+        "image": "/images/portraits/frederic-vasseur.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "loic-serra",
+        "name": "Loïc Serra",
+        "role": "Technical Director (Chassis)",
+        "category": "Engineer",
+        "nationality": "French",
+        "bio": "Former Mercedes performance director leading Ferrari's Maranello chassis and suspension engineering.",
+        "image": "/images/portraits/loic-serra.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "enrico-gualtieri",
+        "name": "Enrico Gualtieri",
+        "role": "Technical Director (Power Unit)",
+        "category": "Engineer",
+        "nationality": "Italian",
+        "bio": "Heads Ferrari's 1.6L V6 Turbo-Hybrid and 2026 sustainable power unit program.",
+        "image": "/images/portraits/enrico-gualtieri.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "bryan-bozzi",
+        "name": "Bryan Bozzi",
+        "role": "Race Engineer (Car #16)",
+        "category": "Engineer",
+        "nationality": "Italian",
+        "bio": "Longtime Ferrari performance engineer pairing with Charles Leclerc for Monaco & Monza triumphs.",
+        "image": "/images/portraits/bryan-bozzi.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "riccardo-adami",
+        "name": "Riccardo Adami",
+        "role": "Race Engineer (Car #44)",
+        "category": "Engineer",
+        "nationality": "Italian",
+        "bio": "Experienced Scuderia race engineer who previously worked with Sebastian Vettel and Carlos Sainz.",
+        "image": "/images/portraits/riccardo-adami.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      }
+    ]
+  },
+  {
+    "id": "mclaren",
+    "name": "McLaren",
+    "fullName": "McLaren Formula 1 Team",
+    "accentColor": "#FF8000",
+    "secondaryColor": "#141418",
+    "liveryPaintHex": "#E86A00",
+    "liveryAccentHex": "#141418",
+    "liveryNumber": "4",
+    "base": "Woking, United Kingdom",
+    "principal": "Andrea Stella",
+    "powerUnit": "Mercedes-AMG High Performance Powertrains",
+    "championships": 9,
+    "foundedYear": 1966,
+    "drivers": [
+      "Lando Norris",
+      "Oscar Piastri"
+    ],
+    "notableDrivers": [
+      "Bruce McLaren",
+      "Emerson Fittipaldi",
+      "James Hunt",
+      "Niki Lauda",
+      "Alain Prost",
+      "Ayrton Senna",
+      "Mika Häkkinen",
+      "Lewis Hamilton",
+      "Lando Norris"
+    ],
+    "leadership": {
+      "principal": "Andrea Stella",
+      "technicalDirector": "Peter Prodromou (Aero) & Rob Marshall (Engineering)",
+      "chiefDesigner": "Neil Houldey",
+      "raceEngineers": [
+        "Will Joseph (Car #4)",
+        "Tom Stallard (Car #81)"
+      ]
+    },
+    "titlesWon": [
+      {
+        "year": 1974,
+        "category": "WCC & WDC",
+        "driver": "Emerson Fittipaldi",
+        "chassis": "M23",
+        "wins": "4 Wins",
+        "clinchedAt": "Watkins Glen (USA)"
+      },
+      {
+        "year": 1984,
+        "category": "WCC & WDC",
+        "driver": "Niki Lauda",
+        "chassis": "MP4/2",
+        "wins": "12 Wins",
+        "clinchedAt": "Estoril (Portugal)"
+      },
+      {
+        "year": 1988,
+        "category": "WCC & WDC",
+        "driver": "Ayrton Senna",
+        "chassis": "MP4/4",
+        "wins": "15 / 16 Wins",
+        "clinchedAt": "Suzuka (Japan)"
+      },
+      {
+        "year": 1991,
+        "category": "WCC & WDC",
+        "driver": "Ayrton Senna",
+        "chassis": "MP4/6",
+        "wins": "8 Wins",
+        "clinchedAt": "Suzuka / Adelaide"
+      },
+      {
+        "year": 1998,
+        "category": "WCC & WDC",
+        "driver": "Mika Häkkinen",
+        "chassis": "MP4/13",
+        "wins": "9 Wins",
+        "clinchedAt": "Suzuka (Japan)"
+      },
+      {
+        "year": 2008,
+        "category": "WDC",
+        "driver": "Lewis Hamilton",
+        "chassis": "MP4-23",
+        "wins": "6 Wins",
+        "clinchedAt": "Interlagos (Brazil)"
+      },
+      {
+        "year": 2024,
+        "category": "WCC",
+        "driver": "Norris & Piastri",
+        "chassis": "MCL38",
+        "wins": "6 Wins",
+        "clinchedAt": "Yas Marina (Abu Dhabi)"
+      }
+    ],
+    "history": "Founded by Bruce McLaren in 1963, iconic for the Senna/Prost era and Mika Häkkinen's dual crowns—surging back to Constructors' glory in 2024 with the MCL38.",
+    "liveryNote": "Papaya orange paired with exposed stealth carbon fiber and chrome highlights.",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@mclaren",
+        "url": "https://instagram.com/mclaren"
+      },
+      {
+        "platform": "x",
+        "handle": "@McLarenF1",
+        "url": "https://x.com/McLarenF1"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@McLaren",
+        "url": "https://youtube.com/@McLaren"
+      },
+      {
+        "platform": "website",
+        "handle": "mclaren.com/racing",
+        "url": "https://www.mclaren.com/racing/formula-1/"
+      }
+    ],
+    "personnel": [
+      {
+        "id": "norris",
+        "name": "Lando Norris",
+        "role": "Race Driver #4",
+        "category": "Driver",
+        "nationality": "British",
+        "bio": "5 GP Wins · 28 Podiums · 10 Poles · 0 World Titles",
+        "image": "/images/portraits/norris.jpg",
+        "instagramHandle": "@landonorris",
+        "instagramUrl": "https://www.instagram.com/landonorris/"
+      },
+      {
+        "id": "piastri",
+        "name": "Oscar Piastri",
+        "role": "Race Driver #81",
+        "category": "Driver",
+        "nationality": "Australian",
+        "bio": "5 GP Wins · 14 Podiums · 2 Poles · 0 World Titles",
+        "image": "/images/portraits/piastri.jpg",
+        "instagramHandle": "@oscarpiastri",
+        "instagramUrl": "https://www.instagram.com/oscarpiastri/"
+      },
+      {
+        "id": "andrea-stella",
+        "name": "Andrea Stella",
+        "role": "Team Principal",
+        "category": "Leadership",
+        "nationality": "Italian",
+        "bio": "Former Ferrari race engineer who restructured Woking to deliver McLaren's 2024 Constructors' Championship.",
+        "image": "/images/portraits/andrea-stella.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "peter-prodromou",
+        "name": "Peter Prodromou",
+        "role": "Technical Director (Aerodynamics)",
+        "category": "Engineer",
+        "nationality": "British-Cypriot",
+        "bio": "Renowned aerodynamicist shaping McLaren's front wing and Venturi floor philosophy.",
+        "image": "/images/portraits/peter-prodromou.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "rob-marshall",
+        "name": "Rob Marshall",
+        "role": "Chief Designer",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Veteran chassis architect bringing championship engineering pedigree to Woking.",
+        "image": "/images/portraits/rob-marshall.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "will-joseph",
+        "name": "Will Joseph",
+        "role": "Director of Race Engineering (Car #4)",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Lando Norris's race engineer guiding McLaren's strategic race execution.",
+        "image": "/images/portraits/will-joseph.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "tom-stallard",
+        "name": "Tom Stallard",
+        "role": "Race Engineer (Car #81)",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Olympic rowing silver medalist turned F1 race engineer working with Oscar Piastri.",
+        "image": "/images/portraits/tom-stallard.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      }
+    ]
+  },
+  {
+    "id": "mercedes",
+    "name": "Mercedes",
+    "fullName": "Mercedes-AMG Petronas F1 Team",
+    "accentColor": "#27F4D2",
+    "secondaryColor": "#C0C0C8",
+    "liveryPaintHex": "#161B20",
+    "liveryAccentHex": "#27F4D2",
+    "liveryNumber": "63",
+    "base": "Brackley, United Kingdom",
+    "principal": "Toto Wolff",
+    "powerUnit": "Mercedes-AMG High Performance Powertrains",
+    "championships": 8,
+    "foundedYear": 2010,
+    "drivers": [
+      "George Russell",
+      "Andrea Kimi Antonelli"
+    ],
+    "notableDrivers": [
+      "Juan Manuel Fangio",
+      "Stirling Moss",
+      "Michael Schumacher",
+      "Nico Rosberg",
+      "Lewis Hamilton",
+      "Valtteri Bottas",
+      "George Russell"
+    ],
+    "leadership": {
+      "principal": "Toto Wolff",
+      "technicalDirector": "James Allison",
+      "chiefDesigner": "John Owen",
+      "raceEngineers": [
+        "Marcus Dudley (Car #63)",
+        "Peter Bonnington (Car #12)"
+      ]
+    },
+    "titlesWon": [
+      {
+        "year": 1954,
+        "category": "WDC",
+        "driver": "Juan Manuel Fangio",
+        "chassis": "W196",
+        "wins": "4 Wins",
+        "clinchedAt": "Bremgarten (Switzerland)"
+      },
+      {
+        "year": 1955,
+        "category": "WDC",
+        "driver": "Juan Manuel Fangio",
+        "chassis": "W196",
+        "wins": "5 Wins",
+        "clinchedAt": "Monza (Italy)"
+      },
+      {
+        "year": 2014,
+        "category": "WCC & WDC",
+        "driver": "Lewis Hamilton",
+        "chassis": "F1 W05",
+        "wins": "16 Wins",
+        "clinchedAt": "Sochi / Abu Dhabi"
+      },
+      {
+        "year": 2016,
+        "category": "WCC & WDC",
+        "driver": "Nico Rosberg",
+        "chassis": "F1 W07",
+        "wins": "19 Wins",
+        "clinchedAt": "Suzuka / Abu Dhabi"
+      },
+      {
+        "year": 2019,
+        "category": "WCC & WDC",
+        "driver": "Lewis Hamilton",
+        "chassis": "F1 W10",
+        "wins": "15 Wins",
+        "clinchedAt": "Suzuka / Austin"
+      },
+      {
+        "year": 2020,
+        "category": "WCC & WDC",
+        "driver": "Lewis Hamilton",
+        "chassis": "F1 W11",
+        "wins": "13 Wins",
+        "clinchedAt": "Imola / Istanbul"
+      },
+      {
+        "year": 2021,
+        "category": "WCC",
+        "driver": "Hamilton & Bottas",
+        "chassis": "F1 W12",
+        "wins": "9 Wins",
+        "clinchedAt": "Yas Marina (Abu Dhabi)"
+      }
+    ],
+    "history": "Engineered the greatest dynasty in F1 history during the turbo-hybrid era, clinching eight consecutive Constructors' Championships (2014–2021) from Brackley and Brixworth.",
+    "liveryNote": "Silver Arrows brushed aluminum blended with raw carbon and Petronas teal.",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@mercedesamgf1",
+        "url": "https://instagram.com/mercedesamgf1"
+      },
+      {
+        "platform": "x",
+        "handle": "@MercedesAMGF1",
+        "url": "https://x.com/MercedesAMGF1"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@MercedesAMGF1",
+        "url": "https://youtube.com/@MercedesAMGF1"
+      },
+      {
+        "platform": "website",
+        "handle": "mercedesamgf1.com",
+        "url": "https://www.mercedesamgf1.com"
+      }
+    ],
+    "personnel": [
+      {
+        "id": "russell",
+        "name": "George Russell",
+        "role": "Race Driver #63",
+        "category": "Driver",
+        "nationality": "British",
+        "bio": "3 GP Wins · 17 Podiums · 5 Poles · 0 World Titles",
+        "image": "/images/portraits/russell.jpg",
+        "instagramHandle": "@georgerussell63",
+        "instagramUrl": "https://www.instagram.com/georgerussell63/"
+      },
+      {
+        "id": "antonelli",
+        "name": "Andrea Kimi Antonelli",
+        "role": "Race Driver #12",
+        "category": "Driver",
+        "nationality": "Italian",
+        "bio": "0 GP Wins · 1 Podiums · 0 Poles · 0 World Titles",
+        "image": "/images/portraits/antonelli.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "toto-wolff",
+        "name": "Toto Wolff",
+        "role": "Team Principal & CEO",
+        "category": "Leadership",
+        "nationality": "Austrian",
+        "bio": "Co-owner and leader of Mercedes-AMG Petronas through eight straight Constructors' Championships.",
+        "image": "/images/portraits/toto-wolff.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "james-allison",
+        "name": "James Allison",
+        "role": "Technical Director",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Championship-winning technical architect overseeing Brackley's chassis and aerodynamics.",
+        "image": "/images/portraits/james-allison.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "john-owen",
+        "name": "John Owen",
+        "role": "Director of Car Design",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Leads overall mechanical packaging and design standards for Silver Arrows chassis.",
+        "image": "/images/portraits/john-owen.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "marcus-dudley",
+        "name": "Marcus Dudley",
+        "role": "Race Engineer (Car #63)",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Coordinates setup, qualifying execution, and tire strategy for George Russell.",
+        "image": "/images/portraits/marcus-dudley.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "peter-bonnington",
+        "name": "Peter Bonnington ('Bono')",
+        "role": "Head of Race Engineering (Car #12)",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Iconic 'Hammer Time' engineer now guiding Andrea Kimi Antonelli's rookie transition.",
+        "image": "/images/portraits/peter-bonnington.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      }
+    ]
+  },
+  {
+    "id": "aston-martin",
+    "name": "Aston Martin",
+    "fullName": "Aston Martin Aramco F1 Team",
+    "accentColor": "#229971",
+    "secondaryColor": "#CEDC00",
+    "liveryPaintHex": "#084D3B",
+    "liveryAccentHex": "#CEDC00",
+    "liveryNumber": "14",
+    "base": "Silverstone, United Kingdom",
+    "principal": "Andy Cowell",
+    "powerUnit": "Mercedes / Honda Works (2026+)",
+    "championships": 0,
+    "foundedYear": 2021,
+    "drivers": [
+      "Fernando Alonso",
+      "Lance Stroll"
+    ],
+    "notableDrivers": [
+      "Sebastian Vettel",
+      "Fernando Alonso",
+      "Lance Stroll"
+    ],
+    "leadership": {
+      "principal": "Andy Cowell",
+      "technicalDirector": "Adrian Newey (Managing Technical Partner) & Enrico Cardile",
+      "chiefDesigner": "Eric Blandin / Dan Fallows",
+      "raceEngineers": [
+        "Andrew Vizard (Car #14)",
+        "Ben Michell (Car #18)"
+      ]
+    },
+    "titlesWon": [],
+    "history": "Built on the legacy of Jordan, Force India, and Racing Point—investing in a new Silverstone wind tunnel campus and bringing Adrian Newey & Honda works power for 2026.",
+    "liveryNote": "Satin British Racing Green with lime-yellow pinstripes.",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@astonmartinf1",
+        "url": "https://instagram.com/astonmartinf1"
+      },
+      {
+        "platform": "x",
+        "handle": "@AstonMartinF1",
+        "url": "https://x.com/AstonMartinF1"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@AstonMartinF1Team",
+        "url": "https://youtube.com/@AstonMartinF1Team"
+      },
+      {
+        "platform": "website",
+        "handle": "astonmartinf1.com",
+        "url": "https://www.astonmartinf1.com"
+      }
+    ],
+    "personnel": [
+      {
+        "id": "alonso",
+        "name": "Fernando Alonso",
+        "role": "Race Driver #14",
+        "category": "Driver",
+        "nationality": "Spanish",
+        "bio": "32 GP Wins · 106 Podiums · 22 Poles · 2 World Titles",
+        "image": "/images/portraits/alonso.jpg",
+        "instagramHandle": "@fernandoalo_oficial",
+        "instagramUrl": "https://www.instagram.com/fernandoalo_oficial/"
+      },
+      {
+        "id": "stroll",
+        "name": "Lance Stroll",
+        "role": "Race Driver #18",
+        "category": "Driver",
+        "nationality": "Canadian",
+        "bio": "0 GP Wins · 3 Podiums · 1 Poles · 0 World Titles",
+        "image": "/images/portraits/stroll.jpg",
+        "instagramHandle": "@lance_stroll",
+        "instagramUrl": "https://www.instagram.com/lance_stroll/"
+      },
+      {
+        "id": "andy-cowell",
+        "name": "Andy Cowell",
+        "role": "Team Principal & CEO",
+        "category": "Leadership",
+        "nationality": "British",
+        "bio": "Former Mercedes HPP managing director leading Aston Martin's transformation into a 2026 Honda works team.",
+        "image": "/images/portraits/andy-cowell.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "adrian-newey",
+        "name": "Adrian Newey",
+        "role": "Managing Technical Partner",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "F1's most decorated car designer (12+ Constructors' titles) joining Silverstone to spearhead 2026.",
+        "image": "/images/portraits/adrian-newey.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "enrico-cardile",
+        "name": "Enrico Cardile",
+        "role": "Chief Technical Officer",
+        "category": "Engineer",
+        "nationality": "Italian",
+        "bio": "Former Ferrari chassis technical chief overseeing Aston Martin's Silverstone campus.",
+        "image": "/images/portraits/enrico-cardile.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "andrew-vizard",
+        "name": "Andrew Vizard",
+        "role": "Race Engineer (Car #14)",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Trackside race engineer paired with two-time World Champion Fernando Alonso.",
+        "image": "/images/portraits/andrew-vizard.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "ben-michell",
+        "name": "Ben Michell",
+        "role": "Race Engineer (Car #18)",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Leads trackside vehicle performance and race strategy communications for Lance Stroll.",
+        "image": "/images/portraits/ben-michell.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      }
+    ]
+  },
+  {
+    "id": "alpine",
+    "name": "Alpine",
+    "fullName": "BWT Alpine Formula One Team",
+    "accentColor": "#FF87BC",
+    "secondaryColor": "#0093CC",
+    "liveryPaintHex": "#005C99",
+    "liveryAccentHex": "#FF87BC",
+    "liveryNumber": "10",
+    "base": "Enstone, United Kingdom",
+    "principal": "Oliver Oakes",
+    "powerUnit": "Renault / Mercedes (2026+)",
+    "championships": 2,
+    "foundedYear": 1981,
+    "drivers": [
+      "Pierre Gasly",
+      "Jack Doohan"
+    ],
+    "notableDrivers": [
+      "Michael Schumacher",
+      "Fernando Alonso",
+      "Kimi Räikkönen",
+      "Esteban Ocon",
+      "Pierre Gasly"
+    ],
+    "leadership": {
+      "principal": "Oliver Oakes",
+      "technicalDirector": "David Sanchez (Executive Technical Director)",
+      "chiefDesigner": "Ciaron Pilbeam / Joe Burnell",
+      "raceEngineers": [
+        "John Howard (Car #10)",
+        "Josh Peckett"
+      ]
+    },
+    "titlesWon": [
+      {
+        "year": 1995,
+        "category": "WCC & WDC (Benetton)",
+        "driver": "Michael Schumacher",
+        "chassis": "B195",
+        "wins": "11 Wins",
+        "clinchedAt": "Aida / Suzuka"
+      },
+      {
+        "year": 2005,
+        "category": "WCC & WDC (Renault)",
+        "driver": "Fernando Alonso",
+        "chassis": "R25",
+        "wins": "8 Wins",
+        "clinchedAt": "Interlagos / Shanghai"
+      },
+      {
+        "year": 2006,
+        "category": "WCC & WDC (Renault)",
+        "driver": "Fernando Alonso",
+        "chassis": "R26",
+        "wins": "8 Wins",
+        "clinchedAt": "Interlagos (Brazil)"
+      }
+    ],
+    "history": "Tracing its Enstone lineage through Toleman, Benetton, and Renault—home to Michael Schumacher's first titles and Fernando Alonso's 2005–2006 championships.",
+    "liveryNote": "Matte carbon black accented with Alpine French blue and BWT pink.",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@alpinef1team",
+        "url": "https://instagram.com/alpinef1team"
+      },
+      {
+        "platform": "x",
+        "handle": "@AlpineF1Team",
+        "url": "https://x.com/AlpineF1Team"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@AlpineF1Team",
+        "url": "https://youtube.com/@AlpineF1Team"
+      },
+      {
+        "platform": "website",
+        "handle": "alpine-cars.co.uk",
+        "todo": "TODO: verify exact official Alpine F1 portal URL"
+      }
+    ],
+    "personnel": [
+      {
+        "id": "gasly",
+        "name": "Pierre Gasly",
+        "role": "Race Driver #10",
+        "category": "Driver",
+        "nationality": "French",
+        "bio": "1 GP Wins · 5 Podiums · 0 Poles · 0 World Titles",
+        "image": "/images/portraits/gasly.jpg",
+        "instagramHandle": "@pierregasly",
+        "instagramUrl": "https://www.instagram.com/pierregasly/"
+      },
+      {
+        "id": "doohan",
+        "name": "Jack Doohan",
+        "role": "Race Driver #7",
+        "category": "Driver",
+        "nationality": "Australian",
+        "bio": "0 GP Wins · 0 Podiums · 0 Poles · 0 World Titles",
+        "image": "/images/portraits/doohan.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "oliver-oakes",
+        "name": "Oliver Oakes",
+        "role": "Team Principal",
+        "category": "Leadership",
+        "nationality": "British",
+        "bio": "Youngest modern F1 Team Principal leading Enstone's competitive rebuild.",
+        "image": "/images/portraits/oliver-oakes.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "david-sanchez",
+        "name": "David Sanchez",
+        "role": "Executive Technical Director",
+        "category": "Engineer",
+        "nationality": "French",
+        "bio": "Aerodynamics leader overseeing Alpine's chassis concept and 2026 transition.",
+        "image": "/images/portraits/david-sanchez.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "ciaron-pilbeam",
+        "name": "Ciaron Pilbeam",
+        "role": "Chief Race Engineer",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Veteran Enstone race engineering chief overseeing trackside operations.",
+        "image": "/images/portraits/ciaron-pilbeam.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "john-howard",
+        "name": "John Howard",
+        "role": "Race Engineer (Car #10)",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Guides qualifying and Sunday strategy for Pierre Gasly.",
+        "image": "/images/portraits/john-howard.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "josh-peckett",
+        "name": "Josh Peckett",
+        "role": "Race Engineer (Second Car)",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Enstone race engineer supporting Alpine's second cockpit.",
+        "image": "/images/portraits/josh-peckett.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      }
+    ]
+  },
+  {
+    "id": "williams",
+    "name": "Williams",
+    "fullName": "Atlassian Williams Racing",
+    "accentColor": "#64C4FF",
+    "secondaryColor": "#041E42",
+    "liveryPaintHex": "#08295C",
+    "liveryAccentHex": "#64C4FF",
+    "liveryNumber": "55",
+    "base": "Grove, United Kingdom",
+    "principal": "James Vowles",
+    "powerUnit": "Mercedes-AMG High Performance Powertrains",
+    "championships": 9,
+    "foundedYear": 1977,
+    "drivers": [
+      "Alex Albon",
+      "Carlos Sainz"
+    ],
+    "notableDrivers": [
+      "Alan Jones",
+      "Keke Rosberg",
+      "Nelson Piquet",
+      "Nigel Mansell",
+      "Alain Prost",
+      "Damon Hill",
+      "Jacques Villeneuve",
+      "Juan Pablo Montoya"
+    ],
+    "leadership": {
+      "principal": "James Vowles",
+      "technicalDirector": "Pat Fry (Chief Technical Officer)",
+      "chiefDesigner": "Matt Harman (Design Director)",
+      "raceEngineers": [
+        "James Urwin (Car #23)",
+        "Gaëtan Jego (Car #55)"
+      ]
+    },
+    "titlesWon": [
+      {
+        "year": 1980,
+        "category": "WCC & WDC",
+        "driver": "Alan Jones",
+        "chassis": "FW07B",
+        "wins": "6 Wins",
+        "clinchedAt": "Montreal / Watkins Glen"
+      },
+      {
+        "year": 1987,
+        "category": "WCC & WDC",
+        "driver": "Nelson Piquet",
+        "chassis": "FW11B",
+        "wins": "9 Wins",
+        "clinchedAt": "Monza / Suzuka"
+      },
+      {
+        "year": 1992,
+        "category": "WCC & WDC",
+        "driver": "Nigel Mansell",
+        "chassis": "FW14B",
+        "wins": "10 Wins",
+        "clinchedAt": "Hungaroring (Hungary)"
+      },
+      {
+        "year": 1993,
+        "category": "WCC & WDC",
+        "driver": "Alain Prost",
+        "chassis": "FW15C",
+        "wins": "10 Wins",
+        "clinchedAt": "Spa / Estoril"
+      },
+      {
+        "year": 1996,
+        "category": "WCC & WDC",
+        "driver": "Damon Hill",
+        "chassis": "FW18",
+        "wins": "12 Wins",
+        "clinchedAt": "Hungaroring / Suzuka"
+      },
+      {
+        "year": 1997,
+        "category": "WCC & WDC",
+        "driver": "Jacques Villeneuve",
+        "chassis": "FW19",
+        "wins": "8 Wins",
+        "clinchedAt": "Jerez (Spain)"
+      }
+    ],
+    "history": "Founded by Sir Frank Williams and Patrick Head, earning 9 Constructors' titles with iconic active-suspension machines like the FW14B before embarking on a modern rebuild with Alex Albon and Carlos Sainz.",
+    "liveryNote": "Deep heritage royal navy blue paired with electric cyan swooshes.",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@williamsracing",
+        "url": "https://instagram.com/williamsracing"
+      },
+      {
+        "platform": "x",
+        "handle": "@WilliamsRacing",
+        "url": "https://x.com/WilliamsRacing"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@WilliamsRacing",
+        "url": "https://youtube.com/@WilliamsRacing"
+      },
+      {
+        "platform": "website",
+        "handle": "williamsf1.com",
+        "url": "https://www.williamsf1.com"
+      }
+    ],
+    "personnel": [
+      {
+        "id": "sainz",
+        "name": "Carlos Sainz",
+        "role": "Race Driver #55",
+        "category": "Driver",
+        "nationality": "Spanish",
+        "bio": "4 GP Wins · 27 Podiums · 6 Poles · 0 World Titles",
+        "image": "/images/portraits/sainz.jpg",
+        "instagramHandle": "@carlossainz55",
+        "instagramUrl": "https://www.instagram.com/carlossainz55/"
+      },
+      {
+        "id": "albon",
+        "name": "Alex Albon",
+        "role": "Race Driver #23",
+        "category": "Driver",
+        "nationality": "Thai",
+        "bio": "0 GP Wins · 2 Podiums · 0 Poles · 0 World Titles",
+        "image": "/images/portraits/albon.jpg",
+        "instagramHandle": "@alex_albon",
+        "instagramUrl": "https://www.instagram.com/alex_albon/"
+      },
+      {
+        "id": "james-vowles",
+        "name": "James Vowles",
+        "role": "Team Principal",
+        "category": "Leadership",
+        "nationality": "British",
+        "bio": "Former Mercedes Motorsport Strategy Director rebuilding Williams' infrastructure and culture.",
+        "image": "/images/portraits/james-vowles.png",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "pat-fry",
+        "name": "Pat Fry",
+        "role": "Chief Technical Officer",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Decades of McLaren, Ferrari, and Alpine engineering leadership driving Grove's resurgence.",
+        "image": "/images/portraits/pat-fry.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "matt-harman",
+        "name": "Matt Harman",
+        "role": "Design Director",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Leads chassis design and mechanical packaging at Grove.",
+        "image": "/images/portraits/matt-harman.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "james-urwin",
+        "name": "James Urwin",
+        "role": "Race Engineer (Car #23)",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Alex Albon's race engineer guiding Williams' points-scoring campaigns.",
+        "image": "/images/portraits/james-urwin.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "gaetan-jego",
+        "name": "Gaëtan Jego",
+        "role": "Race Engineer (Car #55)",
+        "category": "Engineer",
+        "nationality": "French",
+        "bio": "Tracks Carlos Sainz's integration and setup tuning at Williams.",
+        "image": "/images/portraits/gaetan-jego.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      }
+    ]
+  },
+  {
+    "id": "racing-bulls",
+    "name": "Racing Bulls",
+    "fullName": "Visa Cash App Racing Bulls",
+    "accentColor": "#6692FF",
+    "secondaryColor": "#FFFFFF",
+    "liveryPaintHex": "#E6E8EE",
+    "liveryAccentHex": "#2563EB",
+    "liveryNumber": "22",
+    "base": "Faenza, Italy",
+    "principal": "Laurent Mekies",
+    "powerUnit": "Red Bull Powertrains / Honda RBPT",
+    "championships": 0,
+    "foundedYear": 2006,
+    "drivers": [
+      "Yuki Tsunoda",
+      "Isack Hadjar / Liam Lawson"
+    ],
+    "notableDrivers": [
+      "Sebastian Vettel",
+      "Daniel Ricciardo",
+      "Max Verstappen",
+      "Carlos Sainz",
+      "Pierre Gasly",
+      "Yuki Tsunoda"
+    ],
+    "leadership": {
+      "principal": "Laurent Mekies",
+      "technicalDirector": "Tim Goss (Chief Technical Officer) & Jody Egginton",
+      "chiefDesigner": "Paolo Marabini",
+      "raceEngineers": [
+        "Ernesto Desiderio (Car #22)",
+        "Pierre Hamelin"
+      ]
+    },
+    "titlesWon": [],
+    "history": "Formerly Minardi, Toro Rosso, and AlphaTauri—Faenza's celebrated driver academy team where Sebastian Vettel won Monza 2008 and Pierre Gasly won Monza 2020.",
+    "liveryNote": "Crisp gloss white with metallic cobalt blue and red bull accents.",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@visacashapprb",
+        "url": "https://instagram.com/visacashapprb"
+      },
+      {
+        "platform": "x",
+        "handle": "@visacashapprb",
+        "url": "https://x.com/visacashapprb"
+      },
+      {
+        "platform": "youtube",
+        "todo": "TODO: verify official YouTube handle"
+      },
+      {
+        "platform": "website",
+        "handle": "visacashapprb.com",
+        "url": "https://www.visacashapprb.com"
+      }
+    ],
+    "personnel": [
+      {
+        "id": "tsunoda",
+        "name": "Yuki Tsunoda",
+        "role": "Race Driver #22",
+        "category": "Driver",
+        "nationality": "Japanese",
+        "bio": "0 GP Wins · 0 Podiums · 0 Poles · 0 World Titles",
+        "image": "/images/portraits/tsunoda.jpg",
+        "instagramHandle": "@yukitsunoda0511",
+        "instagramUrl": "https://www.instagram.com/yukitsunoda0511/"
+      },
+      {
+        "id": "lawson",
+        "name": "Liam Lawson",
+        "role": "Race Driver #30",
+        "category": "Driver",
+        "nationality": "New Zealander",
+        "bio": "0 GP Wins · 0 Podiums · 0 Poles · 0 World Titles",
+        "image": "/images/portraits/lawson.jpg",
+        "instagramHandle": "@liamlawson30",
+        "instagramUrl": "https://www.instagram.com/liamlawson30/"
+      },
+      {
+        "id": "hadjar",
+        "name": "Isack Hadjar",
+        "role": "Race Driver #6",
+        "category": "Driver",
+        "nationality": "French",
+        "bio": "0 GP Wins · 0 Podiums · 0 Poles · 0 World Titles",
+        "image": "/images/portraits/hadjar.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "laurent-mekies",
+        "name": "Laurent Mekies",
+        "role": "Team Principal",
+        "category": "Leadership",
+        "nationality": "French",
+        "bio": "Former FIA safety director and Ferrari deputy leading Faenza & Milton Keynes operations.",
+        "image": "/images/portraits/laurent-mekies.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "tim-goss",
+        "name": "Tim Goss",
+        "role": "Chief Technical Officer",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Former McLaren and FIA technical veteran overseeing Racing Bulls engineering.",
+        "image": "/images/portraits/tim-goss.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "jody-egginton",
+        "name": "Jody Egginton",
+        "role": "Technical Director",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Longtime Faenza technical leader directing chassis development.",
+        "image": "/images/portraits/jody-egginton.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "ernesto-desiderio",
+        "name": "Ernesto Desiderio",
+        "role": "Race Engineer (Car #22)",
+        "category": "Engineer",
+        "nationality": "Italian",
+        "bio": "Guides Yuki Tsunoda's trackside setup and race communication.",
+        "image": "/images/portraits/ernesto-desiderio.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "pierre-hamelin",
+        "name": "Pierre Hamelin",
+        "role": "Senior Race Engineer",
+        "category": "Engineer",
+        "nationality": "French",
+        "bio": "Experienced Faenza race engineer mentoring Red Bull junior graduates.",
+        "image": "/images/portraits/pierre-hamelin.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      }
+    ]
+  },
+  {
+    "id": "haas",
+    "name": "Haas",
+    "fullName": "MoneyGram Haas F1 Team",
+    "accentColor": "#D4D4D8",
+    "secondaryColor": "#E10600",
+    "liveryPaintHex": "#E5E7EB",
+    "liveryAccentHex": "#E10600",
+    "liveryNumber": "31",
+    "base": "Kannapolis, USA & Banbury, UK",
+    "principal": "Ayao Komatsu",
+    "powerUnit": "Ferrari",
+    "championships": 0,
+    "foundedYear": 2016,
+    "drivers": [
+      "Esteban Ocon",
+      "Oliver Bearman"
+    ],
+    "notableDrivers": [
+      "Romain Grosjean",
+      "Kevin Magnussen",
+      "Nico Hülkenberg",
+      "Esteban Ocon",
+      "Oliver Bearman"
+    ],
+    "leadership": {
+      "principal": "Ayao Komatsu",
+      "technicalDirector": "Andrea De Zordo",
+      "chiefDesigner": "Simone Resta / Tom Coupland",
+      "raceEngineers": [
+        "Laura Müller (Car #31)",
+        "Ronan O'Hare (Car #87)"
+      ]
+    },
+    "titlesWon": [],
+    "history": "America's Formula 1 entrant since 2016, utilizing a lean technical model with Ferrari and Toyota Gazoo Racing—highlighting Kevin Magnussen's sensational 2022 Brazil pole.",
+    "liveryNote": "Exposed carbon black, crisp white, and Haas crimson.",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@haasf1team",
+        "url": "https://instagram.com/haasf1team"
+      },
+      {
+        "platform": "x",
+        "handle": "@HaasF1Team",
+        "url": "https://x.com/HaasF1Team"
+      },
+      {
+        "platform": "youtube",
+        "handle": "@HaasF1Team",
+        "url": "https://youtube.com/@HaasF1Team"
+      },
+      {
+        "platform": "website",
+        "handle": "haasf1team.com",
+        "url": "https://www.haasf1team.com"
+      }
+    ],
+    "personnel": [
+      {
+        "id": "ocon",
+        "name": "Esteban Ocon",
+        "role": "Race Driver #31",
+        "category": "Driver",
+        "nationality": "French",
+        "bio": "1 GP Wins · 4 Podiums · 0 Poles · 0 World Titles",
+        "image": "/images/portraits/ocon.jpg",
+        "instagramHandle": "@estebanocon",
+        "instagramUrl": "https://www.instagram.com/estebanocon/"
+      },
+      {
+        "id": "bearman",
+        "name": "Oliver Bearman",
+        "role": "Race Driver #87",
+        "category": "Driver",
+        "nationality": "British",
+        "bio": "0 GP Wins · 0 Podiums · 0 Poles · 0 World Titles",
+        "image": "/images/portraits/bearman.jpg",
+        "instagramHandle": "@olliebearman",
+        "instagramUrl": "https://www.instagram.com/olliebearman/"
+      },
+      {
+        "id": "ayao-komatsu",
+        "name": "Ayao Komatsu",
+        "role": "Team Principal",
+        "category": "Leadership",
+        "nationality": "Japanese",
+        "bio": "Former trackside engineering director promoted to Team Principal, revitalizing Haas competitiveness.",
+        "image": "/images/portraits/ayao-komatsu.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "andrea-de-zordo",
+        "name": "Andrea De Zordo",
+        "role": "Technical Director",
+        "category": "Engineer",
+        "nationality": "Italian",
+        "bio": "Leads Haas's chassis design and aerodynamic correlation.",
+        "image": "/images/portraits/andrea-de-zordo.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "simone-resta",
+        "name": "Tom Coupland",
+        "role": "Chief Designer",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Directs structural and mechanical car architecture at Banbury.",
+        "image": "/images/portraits/simone-resta.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "laura-muller",
+        "name": "Laura Müller",
+        "role": "Race Engineer (Car #31)",
+        "category": "Engineer",
+        "nationality": "German",
+        "bio": "Formula 1's first female full-time Race Engineer, paired with Esteban Ocon.",
+        "image": "/images/portraits/laura-muller.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "ronan-ohare",
+        "name": "Ronan O'Hare",
+        "role": "Race Engineer (Car #87)",
+        "category": "Engineer",
+        "nationality": "Irish",
+        "bio": "Guides rookie Oliver Bearman's setup and race execution.",
+        "image": "/images/portraits/ronan-ohare.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      }
+    ]
+  },
+  {
+    "id": "sauber-audi",
+    "name": "Sauber / Audi",
+    "fullName": "Stake F1 Team Kick Sauber → Audi F1 (2026)",
+    "accentColor": "#52E252",
+    "secondaryColor": "#111111",
+    "liveryPaintHex": "#141619",
+    "liveryAccentHex": "#52E252",
+    "liveryNumber": "27",
+    "base": "Hinwil, Switzerland",
+    "principal": "Jonathan Wheatley",
+    "powerUnit": "Ferrari → Audi Works PU (2026)",
+    "championships": 0,
+    "foundedYear": 1993,
+    "drivers": [
+      "Nico Hülkenberg",
+      "Gabriel Bortoleto"
+    ],
+    "notableDrivers": [
+      "Kimi Räikkönen",
+      "Felipe Massa",
+      "Robert Kubica",
+      "Sebastian Vettel",
+      "Charles Leclerc",
+      "Valtteri Bottas"
+    ],
+    "leadership": {
+      "principal": "Jonathan Wheatley (with Mattia Binotto COO/CTO)",
+      "technicalDirector": "James Key",
+      "chiefDesigner": "Jan Monchaux / Eric Gandelin",
+      "raceEngineers": [
+        "Steven Petrik (Car #27)",
+        "José Manuel López (Car #5)"
+      ]
+    },
+    "titlesWon": [],
+    "history": "Swiss privateer founded by Peter Sauber in 1993 (winning as BMW Sauber in 2008 Canada), transitioning into the Audi Formula 1 factory works team for 2026.",
+    "liveryNote": "High-visibility neon acid green and stealth carbon.",
+    "socials": [
+      {
+        "platform": "instagram",
+        "handle": "@stakef1team",
+        "url": "https://instagram.com/stakef1team"
+      },
+      {
+        "platform": "x",
+        "handle": "@stakef1team_ks",
+        "url": "https://x.com/stakef1team_ks"
+      },
+      {
+        "platform": "youtube",
+        "todo": "TODO: verify Audi F1 / Sauber YouTube handle"
+      },
+      {
+        "platform": "website",
+        "handle": "sauber-group.com",
+        "url": "https://www.sauber-group.com"
+      }
+    ],
+    "personnel": [
+      {
+        "id": "hulkenberg",
+        "name": "Nico Hülkenberg",
+        "role": "Race Driver #27",
+        "category": "Driver",
+        "nationality": "German",
+        "bio": "0 GP Wins · 0 Podiums · 1 Poles · 0 World Titles",
+        "image": "/images/portraits/hulkenberg.jpg",
+        "instagramHandle": "@hulkhulkenberg",
+        "instagramUrl": "https://www.instagram.com/hulkhulkenberg/"
+      },
+      {
+        "id": "bortoleto",
+        "name": "Gabriel Bortoleto",
+        "role": "Race Driver #5",
+        "category": "Driver",
+        "nationality": "Brazilian",
+        "bio": "0 GP Wins · 0 Podiums · 0 Poles · 0 World Titles",
+        "image": "/images/portraits/bortoleto.jpg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "jonathan-wheatley",
+        "name": "Jonathan Wheatley",
+        "role": "Team Principal",
+        "category": "Leadership",
+        "nationality": "British",
+        "bio": "Longtime Red Bull Sporting Director taking the helm of Hinwil ahead of the 2026 Audi works era.",
+        "image": "/images/portraits/jonathan-wheatley.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "mattia-binotto",
+        "name": "Mattia Binotto",
+        "role": "COO & Chief Technical Officer",
+        "category": "Leadership",
+        "nationality": "Italian-Swiss",
+        "bio": "Former Ferrari Team Principal leading Audi's full factory Formula 1 integration.",
+        "image": "/images/portraits/mattia-binotto.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "james-key",
+        "name": "James Key",
+        "role": "Technical Director",
+        "category": "Engineer",
+        "nationality": "British",
+        "bio": "Experienced chassis technical director steering Hinwil's car development.",
+        "image": "/images/portraits/james-key.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "steven-petrik",
+        "name": "Steven Petrik",
+        "role": "Race Engineer (Car #27)",
+        "category": "Engineer",
+        "nationality": "American",
+        "bio": "Pairs with veteran Nico Hülkenberg on trackside setup and strategy.",
+        "image": "/images/portraits/steven-petrik.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      },
+      {
+        "id": "jose-manuel-lopez",
+        "name": "José Manuel López",
+        "role": "Race Engineer (Car #5)",
+        "category": "Engineer",
+        "nationality": "Spanish",
+        "bio": "Supports F2 champion Gabriel Bortoleto's debut Formula 1 campaign.",
+        "image": "/images/portraits/jose-manuel-lopez.svg",
+        "instagramTodo": "TODO: confirm official Instagram handle"
+      }
+    ]
+  }
+]

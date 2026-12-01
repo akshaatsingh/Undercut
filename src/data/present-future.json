@@ -1,0 +1,43 @@
+{
+  "currentEraTitle": "The 2026+ Reset: Lighter, Agile, Electrified.",
+  "currentEraSummary": "Formula 1 enters its biggest simultaneous chassis and power-unit transformation—combining ~50/50 internal-combustion and electrical power, 100% sustainable fuels, active aerodynamics, and nimbler, lighter cars.",
+  "regChanges": [
+    {
+      "title": "50/50 Hybrid Power Split",
+      "metric": "350 kW (~470 HP) MGU-K",
+      "detail": "Electrical output triples from 120 kW to 350 kW while the complex MGU-H is removed, lowering barriers for Audi, Ford, and Cadillac."
+    },
+    {
+      "title": "100% Sustainable Drop-In Fuel",
+      "metric": "Zero Fossil Carbon",
+      "detail": "Synthesized from non-food biomass and captured carbon without sacrificing energy density—directly transferable to road transport."
+    },
+    {
+      "title": "Active Aerodynamics (X & Z Mode)",
+      "metric": "Movable Front & Rear Wings",
+      "detail": "Cars run high-downforce Z-Mode in corners and flatten both front and rear wings in X-Mode on straights, replacing legacy DRS alongside an electric Overtake Mode."
+    },
+    {
+      "title": "Shorter, Narrower, Lighter Chassis",
+      "metric": "-30 kg & -200 mm Wheelbase",
+      "detail": "Trimming 30 kg of minimum weight, 100 mm of width, and 200 mm of wheelbase makes wheel-to-wheel racing sharper in tight street circuits."
+    }
+  ],
+  "trends": [
+    {
+      "tag": "New Works Entrants",
+      "title": "Audi, Ford & Cadillac Join the Grid",
+      "description": "Audi transforms Sauber into a full German factory team, Ford partners with Red Bull Powertrains, and General Motors/Cadillac enters as the 11th team."
+    },
+    {
+      "tag": "Energy Chess",
+      "title": "Manual Override & Battery Strategy",
+      "description": "Overtaking shifts from passive wing flaps to tactical electrical energy harvesting, clipping management, and manual override bursts."
+    },
+    {
+      "tag": "Net-Zero 2030",
+      "title": "Regionalized Calendar & Bio-Composites",
+      "description": "Freight logistics group regional races together while teams pilot flax/natural-fiber composites and 100% renewable factory energy."
+    }
+  ]
+}

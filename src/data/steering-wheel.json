@@ -1,0 +1,159 @@
+{
+  "totalCostEstimateLabel": "$50,000 – $100,000 (approx. estimate)",
+  "totalCostUsd": 75000,
+  "overview": "A Formula 1 steering wheel is a custom-molded carbon fiber flight computer worth as much as a luxury sports car—packed with titanium paddles, magnetic rotary encoders, and a sunlight-readable telemetry screen.",
+  "costBreakdown": [
+    {
+      "item": "Autoclave Carbon Housing & Grips",
+      "estimatedUsd": 22000,
+      "note": "Custom-ergonomic grip molded to each driver's hands (approx. estimate)"
+    },
+    {
+      "item": "High-Speed Telemetry PCB & Screen",
+      "estimatedUsd": 26000,
+      "note": "FIA-spec ECU interface, shift LEDs & OLED/LCD matrix (approx. estimate)"
+    },
+    {
+      "item": "Titanium Shift & Dual Clutch Paddles",
+      "estimatedUsd": 14000,
+      "note": "Hall-effect magnetic rockers with zero-play microswitches (approx. estimate)"
+    },
+    {
+      "item": "Knurled Aluminum Rotary Switches & Harness",
+      "estimatedUsd": 13000,
+      "note": "Mil-spec quick-release connector & waterproof tactile buttons (approx. estimate)"
+    }
+  ],
+  "controls": [
+    {
+      "id": "display-screen",
+      "index": 1,
+      "name": "Central Telemetry Display",
+      "shortLabel": "Display",
+      "category": "Telemetry & Shifting",
+      "description": "High-contrast 4.3-inch screen surrounded by 15 RPM shift LEDs and 6 marshal flag LEDs.",
+      "raceUse": "Shows gear, lap delta (+/-0.00s), tire temps, brake bias %, ERS state-of-charge, and pit-wall alerts.",
+      "position": [0, 0.046, 0.068]
+    },
+    {
+      "id": "brake-bias",
+      "index": 2,
+      "name": "Brake Bias (BBAL)",
+      "shortLabel": "Brake Bias",
+      "category": "Chassis & Braking",
+      "description": "Thumb-accessible rotary wheel adjusting hydraulic/brake-by-wire balance between front and rear axles.",
+      "raceUse": "Adjusted corner-by-corner (e.g. 56.5% front for heavy braking into Turn 1, shifted rearward as fuel burns off).",
+      "position": [-0.095, 0.014, 0.066]
+    },
+    {
+      "id": "differential",
+      "index": 3,
+      "name": "Differential Settings (DIFF)",
+      "shortLabel": "Diff",
+      "category": "Chassis & Braking",
+      "description": "Three-map rotary controls tuning Entry, Mid-Corner, and Exit locking of the rear differential.",
+      "raceUse": "Unlocks the rear axle for sharper turn-in, then locks it on exit for maximum traction without wheelspin.",
+      "position": [0.095, 0.014, 0.066]
+    },
+    {
+      "id": "ers-overtake",
+      "index": 4,
+      "name": "ERS & Overtake Mode (OV)",
+      "shortLabel": "Overtake",
+      "category": "Power Unit & Aero",
+      "description": "Instant override button unleashing maximum electrical deployment from the MGU-K and Energy Store.",
+      "raceUse": "Pressed down straights for defending or attacking when battery energy is available (~160–470 hp electrical boost).",
+      "position": [0.082, 0.056, 0.066]
+    },
+    {
+      "id": "drs-button",
+      "index": 5,
+      "name": "DRS / Active Aero Button",
+      "shortLabel": "DRS",
+      "category": "Power Unit & Aero",
+      "description": "Momentary trigger button on the upper thumb grip that flattens the rear wing flap.",
+      "raceUse": "Tapped immediately at the DRS activation line; closes automatically as soon as the driver touches the brake pedal.",
+      "position": [-0.082, 0.056, 0.066]
+    },
+    {
+      "id": "radio",
+      "index": 6,
+      "name": "Pit-Wall Radio (RAD)",
+      "shortLabel": "Radio",
+      "category": "Driver Ops & Pit",
+      "description": "Push-to-talk button linking the helmet microphone to the race engineer and pit wall.",
+      "raceUse": "Used on straights for tire feedback, strategy calls ('Box, box'), and warning of track conditions.",
+      "position": [-0.068, 0.032, 0.068]
+    },
+    {
+      "id": "pit-limiter",
+      "index": 7,
+      "name": "Pit Lane Speed Limiter (PL)",
+      "shortLabel": "Pit Limit",
+      "category": "Driver Ops & Pit",
+      "description": "Hard-caps engine RPM and vehicle speed to 80 km/h (or 60 km/h at tight circuits).",
+      "raceUse": "Engaged millimeters before the pit entry line to avoid time-penalties for speeding in the pit lane.",
+      "position": [0.068, 0.032, 0.068]
+    },
+    {
+      "id": "neutral",
+      "index": 8,
+      "name": "Neutral / Reverse (N)",
+      "shortLabel": "Neutral",
+      "category": "Driver Ops & Pit",
+      "description": "Safety-guarded button that drops the 8-speed gearbox out of 1st gear into Neutral (hold for Reverse).",
+      "raceUse": "Pressed when stopping in the pit box, grid box, or after a spin to avoid stalling the engine.",
+      "position": [0.048, 0.072, 0.066]
+    },
+    {
+      "id": "drink",
+      "index": 9,
+      "name": "Drink Pump (DRK)",
+      "shortLabel": "Drink",
+      "category": "Driver Ops & Pit",
+      "description": "Activates a small electric pump pushing electrolyte fluid from a cockpit bladder through a helmet straw.",
+      "raceUse": "Drivers lose up to 3 kg of sweat in hot races like Singapore or Qatar.",
+      "position": [-0.048, 0.072, 0.066]
+    },
+    {
+      "id": "engine-modes",
+      "index": 10,
+      "name": "Engine / Power Mode Dial (STRAT)",
+      "shortLabel": "Strat Mode",
+      "category": "Power Unit & Aero",
+      "description": "12-position rotary dial selecting ERS harvesting/deployment aggressiveness and torque maps.",
+      "raceUse": "Switch from 'Strat 1' full qualifying/overtake deployment to 'Strat 5' battery recharge or wet-weather torque.",
+      "position": [-0.038, -0.032, 0.068]
+    },
+    {
+      "id": "rotary-switches",
+      "index": 11,
+      "name": "Multi-Function Rotary Switches",
+      "shortLabel": "Rotaries",
+      "category": "Telemetry & Shifting",
+      "description": "Central color-coded encoders ('HPP', 'FAIL', 'TYRE', 'MIX') for sensor overrides and wet/dry mappings.",
+      "raceUse": "Allows drivers to silence faulty sensors mid-race ('Default 0-1') without entering the pits.",
+      "position": [0.038, -0.032, 0.068]
+    },
+    {
+      "id": "shift-paddles",
+      "index": 12,
+      "name": "Carbon Gear Shift Paddles",
+      "shortLabel": "Shifts",
+      "category": "Telemetry & Shifting",
+      "description": "Single-piece rear rocker paddle: pull right to upshift, pull left to downshift.",
+      "raceUse": "Drivers make ~3,000–4,000 seamless shifts per Grand Prix across 8 forward gears.",
+      "position": [0.112, 0.0, -0.015]
+    },
+    {
+      "id": "clutch-paddles",
+      "index": 13,
+      "name": "Dual Clutch Launch Paddles",
+      "shortLabel": "Clutch",
+      "category": "Chassis & Braking",
+      "description": "Lower rear paddles tuned for standing race starts and anti-stall protection.",
+      "raceUse": "Driver releases the bite-point clutch smoothly when the five red gantry lights go out.",
+      "position": [-0.112, -0.042, -0.015]
+    }
+  ]
+}
