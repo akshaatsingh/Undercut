@@ -2,10 +2,12 @@
 
 > **Everything about Formula 1 in one interactive web experience** — featuring real 3D constructor cars, an exploded 13-part 3D chassis dissection, a beginner-friendly 8-lesson guide, live current-season championship standings, a Natural Earth 24-circuit world map, interactive tire & steering wheel labs, and team dossiers.
 
+[![CI](https://github.com/akshaatsingh/Undercut/actions/workflows/ci.yml/badge.svg)](https://github.com/akshaatsingh/Undercut/actions/workflows/ci.yml)
 [![Next.js](https://img.shields.io/badge/Next.js-16.4.6-000000?logo=next.js&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.3.0-149ECA?logo=react&logoColor=white)](https://react.dev/)
 [![Three.js](https://img.shields.io/badge/Three.js-0.187-000000?logo=threedotjs&logoColor=white)](https://threejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vitest](https://img.shields.io/badge/Tested%20with-Vitest-6E9F18?logo=vitest&logoColor=white)](https://vitest.dev/)
 
 ---
 
@@ -50,12 +52,36 @@ An interactive **Natural Earth geographic projection** spanning 176 territories 
 
 ---
 
+### 6. Constructor & Paddock Team Dossier
+Clicking **Team Dossier** in the navbar or hero switches cleanly into a full in-page constructor workspace (`TeamDossierSection`) featuring live team filtering, 10-team pill switching, interactive 3D car preview, HQ/Power Unit specifications, clickable personnel cards (drivers, principals, race engineers), and championship title history.
+
+![Constructor and Paddock Team Dossier](docs/screenshots/team-dossier.png)
+
+---
+
+## Performance & Engineering Highlights
+
+- **Viewport-Aware WebGL Lifecycle (`useViewportActive` + `frameloop`)**: Rather than running multiple Three.js render loops continuously during scroll, each canvas observes viewport intersection and sets `frameloop={isActive ? "always" : "never"}` (`src/hooks/useViewportActive.ts`), dropping off-screen GPU work to zero.
+- **Bounded Pixel Ratio & Shadow Baking**: Canvases cap resolution at `dpr={[1, 1.25]}` with `powerPreference: "high-performance"` and single-frame `ContactShadows` (`frames={1}`) to avoid fill-rate bottlenecks on high-DPI displays, wrapped in `WebGLErrorBoundary` (`src/components/three/LazyCanvasShell.tsx`) for graceful fallback.
+- **GLB Normalization & Decoder Pipeline (`src/lib/rb22Loader.ts`)**: Configures `MeshoptDecoder` and parses shared geometries/livery templates once per constructor model so switching teams in Hero, Anatomy, or Dossier stays responsive:
+
+| Constructor Asset | File | Size |
+| :--- | :--- | ---: |
+| McLaren MCL39 | `public/models/mclaren.glb` | 1.85 MB |
+| Red Bull RB22 | `public/models/rb22.glb` | 3.83 MB |
+| Sauber / Alfa Romeo C42 | `public/models/sauber-audi.glb` | 18.32 MB |
+| Mercedes W14 | `public/models/mercedes.glb` | 21.95 MB |
+| Ferrari SF-25 | `public/models/ferrari.glb` | 23.45 MB |
+
+- **Resilient Live API & Automated Testing (`src/lib/f1Api.ts`)**: `/api/f1` combines a `60s` server in-memory TTL cache with `Cache-Control: public, s-maxage=60, stale-while-revalidate=120`, strict season parameter sanitization, `?refresh=1` `no-store` bypass, and automatic `SNAPSHOT_FALLBACK` recovery — verified via **10 Vitest unit tests** (`npm test`) plus GitHub Actions CI (`lint`, `test`, `build` on every push).
+
+---
+
 ## Key Features
 
-- **In-Page View Switcher & Chapter Navigation**: Stay in flow on the main landing scroll (*Hero*, *F1 in 60s*, *Car Anatomy*) or jump directly into dedicated focused workspaces via the top pill navbar or `Explore` drawer (*New to F1*, *Steering Wheel*, *Tires*, *Tracks*, *Standings*, *Drivers*, *Teams*, *Timeline*, *Present & Future*, *Glossary & Quiz*).
-- **Dynamic Constructor Theming (`TeamThemeContext`)**: Selecting any of the 10 teams from the Hero selector, floating Team Sidebar badge, or Dossier updates accent colors, CSS theme tokens, active 3D chassis, and contextual stats globally.
-- **Dedicated Constructor Dossier Pages (`/teams/[id]`)**: Deep-dive pages per team featuring 3D car inspection (`TeamCarCanvas`), driver profiles, chassis specs, and team history.
-- **Performance-First 3D Rendering**: Uses viewport visibility detection (`useViewportActive` + `LazyCanvasShell`) and capped pixel ratios (`dpr`) to pause off-screen WebGL canvases and keep scrolling responsive.
+- **In-Page View Switcher & Chapter Navigation**: Stay in flow on the main landing scroll (*Hero*, *F1 in 60s*, *Car Anatomy*) or jump directly into dedicated focused workspaces via the top pill navbar or `Explore` drawer (*New to F1*, *Team Dossier*, *Steering Wheel*, *Tires*, *Tracks*, *Standings*, *Drivers*, *Teams*, *Timeline*, *Present & Future*, *Glossary & Quiz*).
+- **Dynamic Constructor Theming (`TeamThemeContext`)**: Selecting any of the 10 teams updates accent colors, CSS theme tokens, active 3D chassis, and contextual stats globally.
+- **Dedicated Constructor Dossier Pages (`/teams/[id]`)**: Deep-dive routes per team featuring 3D car inspection (`TeamCarCanvas`), driver profiles, chassis specs, and team history.
 - **Zero-Secret Public Architecture**: No private API keys or third-party auth tokens are required to run or host the app. Live standings fetch from public Jolpica-F1 & OpenF1 APIs server-side with automatic fallback resilience.
 
 ---
@@ -69,6 +95,7 @@ An interactive **Natural Earth geographic projection** spanning 176 territories 
 | **Data Visualization & Maps** | `d3-geo` `3.1.2`, `topojson-client` `3.1.0`, `world-atlas` `2.0.2` |
 | **Styling & Motion** | Tailwind CSS `4.3.3`, Framer Motion `14.14.0`, GSAP `3.15.1`, Lucide React |
 | **Live F1 Data** | Public Jolpica-F1 (`api.jolpi.ca/ergast/f1`) & OpenF1 (`api.openf1.org/v1`) REST APIs |
+| **Testing & CI** | Vitest `3`, ESLint `9`, GitHub Actions (`.github/workflows/ci.yml`) |
 
 ---
 
@@ -76,6 +103,7 @@ An interactive **Natural Earth geographic projection** spanning 176 territories 
 
 ```text
 f1-guide/
+├── .github/workflows/ci.yml      # Automated CI pipeline (lint, test, build)
 ├── docs/
 │   └── screenshots/              # Verified UI screenshots used in documentation
 ├── public/
@@ -87,18 +115,21 @@ f1-guide/
 │   │   ├── api/f1/route.ts       # Live F1 standings API route (public endpoints, 60s cache + refresh)
 │   │   ├── teams/[id]/page.tsx   # Dynamic team dossier route
 │   │   ├── globals.css           # Global theme tokens & Tailwind v4 setup
-│   │   ├── layout.tsx            # Root shell (Navbar, Sidebars, ScrollProvider)
+│   │   ├── layout.tsx            # Root shell (Navbar, ChaptersSidebar, ScrollProvider)
 │   │   └── page.tsx              # Home page shell
 │   ├── components/
-│   │   ├── layout/               # Navbar, ChaptersSidebar, TeamSidebar, TeamThemeContext, HomePageShell
-│   │   ├── sections/             # Hero, NewToF1, CarAnatomy, Standings, Tracks, Tires, SteeringWheel, etc.
+│   │   ├── layout/               # Navbar, ChaptersSidebar, TeamThemeContext, HomePageShell
+│   │   ├── sections/             # Hero, NewToF1, TeamDossier, CarAnatomy, Standings, Tracks, etc.
 │   │   ├── three/                # R3F canvases & 3D car/wheel/tire/powertrain renderers
 │   │   └── ui/                   # Modals & social icon helpers
 │   ├── data/                     # Curated JSON datasets (car-parts, tracks, teams, drivers, new-to-f1, etc.)
 │   ├── hooks/                    # Viewport activity hook for pausing off-screen canvases
-│   ├── lib/                      # f1Api live client, rb22Loader model normalization, data loaders
+│   ├── lib/
+│   │   ├── __tests__/            # Vitest suites for f1Api caching/fallback and dataset integrity
+│   │   └── ...                   # f1Api live client, rb22Loader model normalization, data loaders
 │   └── types/                    # TypeScript interfaces
 ├── next.config.ts
+├── vitest.config.ts
 └── package.json
 ```
 
@@ -125,10 +156,11 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### Production Build & Lint
+### Tests, Production Build & Lint
 
 ```bash
 npm run lint
+npm test
 npm run build
 npm run start
 ```
